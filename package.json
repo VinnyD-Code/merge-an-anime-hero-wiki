@@ -4,10 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "parse": "node scripts/parse-config.mjs",
-    "predev": "node scripts/parse-config.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/parse-config.mjs",
     "build": "tsc -b && vite build && node scripts/spa-fallback.mjs",
     "lint": "oxlint",
     "preview": "vite preview"

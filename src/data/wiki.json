@@ -1,0 +1,1964 @@
+{
+  "altar": [
+    {
+      "coins": 0,
+      "level": 1,
+      "odds": {
+        "Common": 55,
+        "Epic": 5,
+        "Legendary": 1,
+        "Rare": 12,
+        "Uncommon": 27
+      },
+      "stars": 2
+    },
+    {
+      "coins": 1500,
+      "level": 2,
+      "odds": {
+        "Common": 48,
+        "Epic": 6.5,
+        "Legendary": 1.5,
+        "Rare": 15,
+        "Uncommon": 29
+      },
+      "stars": 2
+    },
+    {
+      "coins": 6000,
+      "level": 3,
+      "odds": {
+        "Common": 40,
+        "Epic": 8.5,
+        "Legendary": 2.5,
+        "Rare": 19,
+        "Uncommon": 30
+      },
+      "stars": 3
+    },
+    {
+      "coins": 20000,
+      "level": 4,
+      "odds": {
+        "Common": 33,
+        "Epic": 10.5,
+        "Legendary": 3.5,
+        "Rare": 23,
+        "Uncommon": 30
+      },
+      "stars": 3
+    },
+    {
+      "coins": 60000,
+      "level": 5,
+      "odds": {
+        "Common": 25,
+        "Epic": 13,
+        "Legendary": 5,
+        "Rare": 27,
+        "Uncommon": 30
+      },
+      "stars": 4
+    }
+  ],
+  "heroes": [
+    {
+      "forms": [
+        {
+          "atk": 10,
+          "copies": 1,
+          "hp": 80,
+          "key": "base",
+          "title": "Hoodie Fighter"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 2.6x",
+            "tag": "BST"
+          },
+          "atk": 14,
+          "copies": 3,
+          "hp": 105,
+          "key": "first",
+          "title": "Hoodie Striker"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 18,
+          "copies": 6,
+          "hp": 145,
+          "key": "final",
+          "title": "Hoodie Blast"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 23,
+          "copies": 13,
+          "hp": 185,
+          "key": "awakened",
+          "title": "Awakened Hoodie Blast"
+        }
+      ],
+      "id": "hoodie",
+      "name": "Hoodie Fighter",
+      "rarity": "Common",
+      "role": "Fighter",
+      "skill": {
+        "color": "#FF82A0",
+        "desc": "Hurt enemies pop",
+        "name": "BLACK FLASH"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 10,
+          "copies": 1,
+          "hp": 80,
+          "key": "base",
+          "title": "Pink Telepath"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 12% max HP",
+            "tag": "HEL"
+          },
+          "atk": 5,
+          "copies": 3,
+          "hp": 194,
+          "key": "first",
+          "title": "Pink Telepath"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 8,
+          "copies": 6,
+          "hp": 239,
+          "key": "final",
+          "title": "Telepath Mend"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 10,
+          "copies": 13,
+          "hp": 305,
+          "key": "awakened",
+          "title": "Awakened Telepath Mend"
+        }
+      ],
+      "id": "telepath",
+      "name": "Pink Telepath",
+      "rarity": "Common",
+      "role": "Tank",
+      "skill": {
+        "color": "#FFAAD2",
+        "desc": "Team hits harder, even when resting",
+        "name": "MIND SPARKLE"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 10,
+          "copies": 1,
+          "hp": 80,
+          "key": "base",
+          "title": "Notebook Student"
+        },
+        {
+          "ability": {
+            "color": "#5AC8FF",
+            "desc": "Slow: hit enemies move and attack at 70% speed for 3 s",
+            "tag": "SLW"
+          },
+          "atk": 14,
+          "copies": 3,
+          "hp": 105,
+          "key": "first",
+          "title": "Notebook Striker"
+        },
+        {
+          "ability": {
+            "color": "#5AC8FF",
+            "desc": "Slow: hit enemies move and attack at 40% speed for 3 s",
+            "tag": "SLW"
+          },
+          "atk": 19,
+          "copies": 6,
+          "hp": 136,
+          "key": "final",
+          "title": "Notebook Surge"
+        },
+        {
+          "ability": {
+            "color": "#5AC8FF",
+            "desc": "Slow: hit enemies move and attack at 40% speed for 3 s",
+            "tag": "SLW"
+          },
+          "atk": 24,
+          "copies": 13,
+          "hp": 174,
+          "key": "awakened",
+          "title": "Awakened Notebook Surge"
+        }
+      ],
+      "id": "notebook",
+      "name": "Notebook Student",
+      "rarity": "Common",
+      "role": "Fighter",
+      "skill": {
+        "color": "#A08CC8",
+        "desc": "Freezes every enemy briefly",
+        "name": "DARK AURA"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 10,
+          "copies": 1,
+          "hp": 80,
+          "key": "base",
+          "title": "Crouch Detective"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 21% less damage",
+            "tag": "GRD"
+          },
+          "atk": 5,
+          "copies": 3,
+          "hp": 194,
+          "key": "first",
+          "title": "Detective Guard"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 6,
+          "copies": 6,
+          "hp": 263,
+          "key": "final",
+          "title": "Detective Wall"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 8,
+          "copies": 13,
+          "hp": 336,
+          "key": "awakened",
+          "title": "Awakened Detective Wall"
+        }
+      ],
+      "id": "detective",
+      "name": "Crouch Detective",
+      "rarity": "Common",
+      "role": "Tank",
+      "skill": {
+        "color": "#B4BED2",
+        "desc": "Team gets more health, even when resting",
+        "name": "DEDUCTION"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 25,
+          "copies": 1,
+          "hp": 200,
+          "key": "base",
+          "title": "Green Hero"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 2.6x",
+            "tag": "BST"
+          },
+          "atk": 35,
+          "copies": 3,
+          "hp": 262,
+          "key": "first",
+          "title": "Green Striker"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 45,
+          "copies": 5,
+          "hp": 363,
+          "key": "final",
+          "title": "Green Blast"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 57,
+          "copies": 9,
+          "hp": 464,
+          "key": "awakened",
+          "title": "Awakened Green Blast"
+        }
+      ],
+      "id": "green",
+      "name": "Green Hero",
+      "rarity": "Uncommon",
+      "role": "Fighter",
+      "skill": {
+        "color": "#50DC82",
+        "desc": "Hurt enemies pop",
+        "name": "FULL SMASH"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 25,
+          "copies": 1,
+          "hp": 200,
+          "key": "base",
+          "title": "Pink Demon"
+        },
+        {
+          "ability": {
+            "color": "#FF416E",
+            "desc": "Crit: 35% chance to hit for 2x",
+            "tag": "CRT"
+          },
+          "atk": 35,
+          "copies": 3,
+          "hp": 262,
+          "key": "first",
+          "title": "Demon Striker"
+        },
+        {
+          "ability": {
+            "color": "#FF416E",
+            "desc": "Crit: 35% chance to hit for 3x",
+            "tag": "CRT"
+          },
+          "atk": 47,
+          "copies": 5,
+          "hp": 341,
+          "key": "final",
+          "title": "Demon Surge"
+        },
+        {
+          "ability": {
+            "color": "#FF416E",
+            "desc": "Crit: 35% chance to hit for 3x",
+            "tag": "CRT"
+          },
+          "atk": 60,
+          "copies": 9,
+          "hp": 436,
+          "key": "awakened",
+          "title": "Awakened Demon Surge"
+        }
+      ],
+      "id": "demon",
+      "name": "Pink Demon",
+      "rarity": "Uncommon",
+      "role": "Fighter",
+      "skill": {
+        "color": "#FF96BE",
+        "desc": "Attacks faster",
+        "name": "DEMON CLAWS"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 25,
+          "copies": 1,
+          "hp": 200,
+          "key": "base",
+          "title": "Silver Assassin"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 21% less damage",
+            "tag": "GRD"
+          },
+          "atk": 12,
+          "copies": 3,
+          "hp": 485,
+          "key": "first",
+          "title": "Silver Guard"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 15,
+          "copies": 5,
+          "hp": 658,
+          "key": "final",
+          "title": "Silver Wall"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 19,
+          "copies": 9,
+          "hp": 841,
+          "key": "awakened",
+          "title": "Awakened Silver Wall"
+        }
+      ],
+      "id": "silver",
+      "name": "Silver Assassin",
+      "rarity": "Uncommon",
+      "role": "Tank",
+      "skill": {
+        "color": "#BEDCFF",
+        "desc": "Attacks much faster",
+        "name": "LIGHTNING CLAWS"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 25,
+          "copies": 1,
+          "hp": 200,
+          "key": "base",
+          "title": "Space Cowboy"
+        },
+        {
+          "ability": {
+            "color": "#FF416E",
+            "desc": "Crit: 35% chance to hit for 2x",
+            "tag": "CRT"
+          },
+          "atk": 35,
+          "copies": 3,
+          "hp": 262,
+          "key": "first",
+          "title": "Cowboy Striker"
+        },
+        {
+          "ability": {
+            "color": "#FF416E",
+            "desc": "Crit: 35% chance to hit for 3x",
+            "tag": "CRT"
+          },
+          "atk": 47,
+          "copies": 5,
+          "hp": 341,
+          "key": "final",
+          "title": "Cowboy Surge"
+        },
+        {
+          "ability": {
+            "color": "#FF416E",
+            "desc": "Crit: 35% chance to hit for 3x",
+            "tag": "CRT"
+          },
+          "atk": 60,
+          "copies": 9,
+          "hp": 436,
+          "key": "awakened",
+          "title": "Awakened Cowboy Surge"
+        }
+      ],
+      "id": "cowboy",
+      "name": "Space Cowboy",
+      "rarity": "Uncommon",
+      "role": "Fighter",
+      "skill": {
+        "color": "#78A0DC",
+        "desc": "A shot hits every enemy",
+        "name": "TRIPLE SHOT"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 25,
+          "copies": 1,
+          "hp": 200,
+          "key": "base",
+          "title": "Rocket Robot"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 21% less damage",
+            "tag": "GRD"
+          },
+          "atk": 12,
+          "copies": 3,
+          "hp": 485,
+          "key": "first",
+          "title": "Robot Guard"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 15,
+          "copies": 5,
+          "hp": 658,
+          "key": "final",
+          "title": "Robot Wall"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 19,
+          "copies": 9,
+          "hp": 841,
+          "key": "awakened",
+          "title": "Awakened Robot Wall"
+        }
+      ],
+      "id": "robot",
+      "name": "Rocket Robot",
+      "rarity": "Uncommon",
+      "role": "Tank",
+      "skill": {
+        "color": "#FF785A",
+        "desc": "Attacks faster",
+        "name": "ROCKET PUNCH"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 63,
+          "copies": 1,
+          "hp": 500,
+          "key": "base",
+          "title": "Triple Swordsman"
+        },
+        {
+          "ability": {
+            "color": "#FF6428",
+            "desc": "Splash: hits enemies next to the target for 33% damage",
+            "tag": "CLV"
+          },
+          "atk": 86,
+          "copies": 3,
+          "hp": 655,
+          "key": "first",
+          "title": "Triple Striker"
+        },
+        {
+          "ability": {
+            "color": "#FF6428",
+            "desc": "Splash: hits enemies next to the target for 65% damage",
+            "tag": "CLV"
+          },
+          "atk": 117,
+          "copies": 5,
+          "hp": 852,
+          "key": "final",
+          "title": "Triple Surge"
+        },
+        {
+          "ability": {
+            "color": "#FF6428",
+            "desc": "Splash: hits enemies next to the target for 65% damage",
+            "tag": "CLV"
+          },
+          "atk": 150,
+          "copies": 8,
+          "hp": 1089,
+          "key": "awakened",
+          "title": "Awakened Triple Surge"
+        }
+      ],
+      "id": "triple",
+      "name": "Triple Swordsman",
+      "rarity": "Rare",
+      "role": "Fighter",
+      "skill": {
+        "color": "#50C86E",
+        "desc": "Attacks faster",
+        "name": "SWORD TORNADO"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 63,
+          "copies": 1,
+          "hp": 500,
+          "key": "base",
+          "title": "Masked Mentor"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 12% max HP",
+            "tag": "HEL"
+          },
+          "atk": 31,
+          "copies": 3,
+          "hp": 1213,
+          "key": "first",
+          "title": "Mentor Guard"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 53,
+          "copies": 5,
+          "hp": 1494,
+          "key": "final",
+          "title": "Mentor Mend"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 68,
+          "copies": 8,
+          "hp": 1909,
+          "key": "awakened",
+          "title": "Awakened Mentor Mend"
+        }
+      ],
+      "id": "mentor",
+      "name": "Masked Mentor",
+      "rarity": "Rare",
+      "role": "Tank",
+      "skill": {
+        "color": "#AAC8DC",
+        "desc": "A lightning hit on every enemy",
+        "name": "LIGHTNING HAND"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 63,
+          "copies": 1,
+          "hp": 500,
+          "key": "base",
+          "title": "Dark Rival"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 2.6x",
+            "tag": "BST"
+          },
+          "atk": 86,
+          "copies": 3,
+          "hp": 655,
+          "key": "first",
+          "title": "Rival Striker"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 112,
+          "copies": 5,
+          "hp": 907,
+          "key": "final",
+          "title": "Rival Blast"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 143,
+          "copies": 8,
+          "hp": 1159,
+          "key": "awakened",
+          "title": "Awakened Rival Blast"
+        }
+      ],
+      "id": "rival",
+      "name": "Dark Rival",
+      "rarity": "Rare",
+      "role": "Fighter",
+      "skill": {
+        "color": "#5A5AC8",
+        "desc": "Attacks much faster",
+        "name": "LIGHTNING DASH"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 63,
+          "copies": 1,
+          "hp": 500,
+          "key": "base",
+          "title": "Checkered Slayer"
+        },
+        {
+          "ability": {
+            "color": "#FF6428",
+            "desc": "Splash: hits enemies next to the target for 33% damage",
+            "tag": "CLV"
+          },
+          "atk": 86,
+          "copies": 3,
+          "hp": 655,
+          "key": "first",
+          "title": "Slayer Striker"
+        },
+        {
+          "ability": {
+            "color": "#FF6428",
+            "desc": "Splash: hits enemies next to the target for 65% damage",
+            "tag": "CLV"
+          },
+          "atk": 112,
+          "copies": 5,
+          "hp": 907,
+          "key": "final",
+          "title": "Slayer Blast"
+        },
+        {
+          "ability": {
+            "color": "#FF6428",
+            "desc": "Splash: hits enemies next to the target for 65% damage",
+            "tag": "CLV"
+          },
+          "atk": 143,
+          "copies": 8,
+          "hp": 1159,
+          "key": "awakened",
+          "title": "Awakened Slayer Blast"
+        }
+      ],
+      "id": "slayer",
+      "name": "Checkered Slayer",
+      "rarity": "Rare",
+      "role": "Fighter",
+      "skill": {
+        "color": "#5AB4AA",
+        "desc": "Freezes every enemy briefly",
+        "name": "WATER DRAGON"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 63,
+          "copies": 1,
+          "hp": 500,
+          "key": "base",
+          "title": "Cape Scout"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 21% less damage",
+            "tag": "GRD"
+          },
+          "atk": 31,
+          "copies": 3,
+          "hp": 1213,
+          "key": "first",
+          "title": "Cape Guard"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 38,
+          "copies": 5,
+          "hp": 1646,
+          "key": "final",
+          "title": "Cape Wall"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 49,
+          "copies": 8,
+          "hp": 2103,
+          "key": "awakened",
+          "title": "Awakened Cape Wall"
+        }
+      ],
+      "id": "cape",
+      "name": "Cape Scout",
+      "rarity": "Rare",
+      "role": "Tank",
+      "skill": {
+        "color": "#6EAA6E",
+        "desc": "Team hits harder, even when resting",
+        "name": "CAPE CROSS"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 63,
+          "copies": 1,
+          "hp": 500,
+          "key": "base",
+          "title": "Metal Alchemist"
+        },
+        {
+          "ability": {
+            "color": "#FF69D2",
+            "desc": "Taunt: enemies attack this guardian first, takes 35% less damage",
+            "tag": "TNT"
+          },
+          "atk": 31,
+          "copies": 3,
+          "hp": 1213,
+          "key": "first",
+          "title": "Metal Guard"
+        },
+        {
+          "ability": {
+            "color": "#FF69D2",
+            "desc": "Taunt: enemies attack this guardian first, takes 70% less damage",
+            "tag": "TNT"
+          },
+          "atk": 38,
+          "copies": 5,
+          "hp": 1646,
+          "key": "final",
+          "title": "Metal Wall"
+        },
+        {
+          "ability": {
+            "color": "#FF69D2",
+            "desc": "Taunt: enemies attack this guardian first, takes 70% less damage",
+            "tag": "TNT"
+          },
+          "atk": 49,
+          "copies": 8,
+          "hp": 2103,
+          "key": "awakened",
+          "title": "Awakened Metal Wall"
+        }
+      ],
+      "id": "metal",
+      "name": "Metal Alchemist",
+      "rarity": "Rare",
+      "role": "Tank",
+      "skill": {
+        "color": "#DC5046",
+        "desc": "Team gets more health, even when resting",
+        "name": "STONE SPIKES"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 63,
+          "copies": 1,
+          "hp": 500,
+          "key": "base",
+          "title": "Moon Guardian"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 12% max HP",
+            "tag": "HEL"
+          },
+          "atk": 31,
+          "copies": 3,
+          "hp": 1213,
+          "key": "first",
+          "title": "Moon Guard"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 53,
+          "copies": 5,
+          "hp": 1494,
+          "key": "final",
+          "title": "Moon Mend"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 68,
+          "copies": 8,
+          "hp": 1909,
+          "key": "awakened",
+          "title": "Awakened Moon Mend"
+        }
+      ],
+      "id": "moon",
+      "name": "Moon Guardian",
+      "rarity": "Rare",
+      "role": "Tank",
+      "skill": {
+        "color": "#FFAADC",
+        "desc": "Attacks faster",
+        "name": "MOON HEARTS"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 156,
+          "copies": 1,
+          "hp": 1250,
+          "key": "base",
+          "title": "Wind Ninja"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 2.6x",
+            "tag": "BST"
+          },
+          "atk": 216,
+          "copies": 3,
+          "hp": 1638,
+          "key": "first",
+          "title": "Gust Runner"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 302,
+          "copies": 5,
+          "hp": 2039,
+          "key": "final",
+          "title": "Spiral Orb"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 386,
+          "copies": 9,
+          "hp": 2605,
+          "key": "awakened",
+          "title": "Awakened Spiral Orb"
+        }
+      ],
+      "id": "wind",
+      "name": "Wind Ninja",
+      "rarity": "Epic",
+      "role": "Fighter",
+      "skill": {
+        "color": "#5ADCFF",
+        "desc": "Attacks faster",
+        "name": "ECHO RUSH"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 156,
+          "copies": 1,
+          "hp": 1250,
+          "key": "base",
+          "title": "Straw Pirate"
+        },
+        {
+          "ability": {
+            "color": "#BE96FF",
+            "desc": "Team aura: the whole team takes 10% less damage",
+            "tag": "AUR"
+          },
+          "atk": 76,
+          "copies": 3,
+          "hp": 3032,
+          "key": "first",
+          "title": "Stretch Guard"
+        },
+        {
+          "ability": {
+            "color": "#BE96FF",
+            "desc": "Team aura: the whole team takes 20% less damage",
+            "tag": "AUR"
+          },
+          "atk": 95,
+          "copies": 5,
+          "hp": 4115,
+          "key": "final",
+          "title": "Stretch Wall"
+        },
+        {
+          "ability": {
+            "color": "#BE96FF",
+            "desc": "Team aura: the whole team takes 20% less damage",
+            "tag": "AUR"
+          },
+          "atk": 121,
+          "copies": 9,
+          "hp": 5258,
+          "key": "awakened",
+          "title": "Awakened Stretch Wall"
+        }
+      ],
+      "id": "straw",
+      "name": "Straw Pirate",
+      "rarity": "Epic",
+      "role": "Tank",
+      "skill": {
+        "color": "#E6503C",
+        "desc": "Attacks much faster",
+        "name": "RUBBER BARRAGE"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 156,
+          "copies": 1,
+          "hp": 1250,
+          "key": "base",
+          "title": "Flame Prince"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 21% less damage",
+            "tag": "GRD"
+          },
+          "atk": 76,
+          "copies": 3,
+          "hp": 3032,
+          "key": "first",
+          "title": "Prince Guard"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 95,
+          "copies": 5,
+          "hp": 4115,
+          "key": "final",
+          "title": "Prince Wall"
+        },
+        {
+          "ability": {
+            "color": "#C8D2E1",
+            "desc": "Guard: takes 42% less damage",
+            "tag": "GRD"
+          },
+          "atk": 121,
+          "copies": 9,
+          "hp": 5258,
+          "key": "awakened",
+          "title": "Awakened Prince Wall"
+        }
+      ],
+      "id": "prince",
+      "name": "Flame Prince",
+      "rarity": "Epic",
+      "role": "Tank",
+      "skill": {
+        "color": "#965AFF",
+        "desc": "Stars of purple energy fall on every enemy",
+        "name": "ROYAL BEAM"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 156,
+          "copies": 1,
+          "hp": 1250,
+          "key": "base",
+          "title": "Twin Scout"
+        },
+        {
+          "ability": {
+            "color": "#82F564",
+            "desc": "Pierce: the shot also hits 1 enemy behind the target",
+            "tag": "PRC"
+          },
+          "atk": 216,
+          "copies": 3,
+          "hp": 1638,
+          "key": "first",
+          "title": "Scout Striker"
+        },
+        {
+          "ability": {
+            "color": "#82F564",
+            "desc": "Pierce: the shot also hits 3 enemies behind the target",
+            "tag": "PRC"
+          },
+          "atk": 293,
+          "copies": 5,
+          "hp": 2131,
+          "key": "final",
+          "title": "Scout Surge"
+        },
+        {
+          "ability": {
+            "color": "#82F564",
+            "desc": "Pierce: the shot also hits 3 enemies behind the target",
+            "tag": "PRC"
+          },
+          "atk": 374,
+          "copies": 9,
+          "hp": 2723,
+          "key": "awakened",
+          "title": "Awakened Scout Surge"
+        }
+      ],
+      "id": "scout",
+      "name": "Twin Scout",
+      "rarity": "Epic",
+      "role": "Fighter",
+      "skill": {
+        "color": "#5AC8A0",
+        "desc": "Freezes every enemy briefly",
+        "name": "BLADE WHIRLWIND"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 156,
+          "copies": 1,
+          "hp": 1250,
+          "key": "base",
+          "title": "Orange Swordsman"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 12% max HP",
+            "tag": "HEL"
+          },
+          "atk": 76,
+          "copies": 3,
+          "hp": 3032,
+          "key": "first",
+          "title": "Orange Guard"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 133,
+          "copies": 5,
+          "hp": 3735,
+          "key": "final",
+          "title": "Orange Mend"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 170,
+          "copies": 9,
+          "hp": 4773,
+          "key": "awakened",
+          "title": "Awakened Orange Mend"
+        }
+      ],
+      "id": "orange",
+      "name": "Orange Swordsman",
+      "rarity": "Epic",
+      "role": "Tank",
+      "skill": {
+        "color": "#FF8C32",
+        "desc": "Hurt enemies pop",
+        "name": "MOON SLASH"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 391,
+          "copies": 1,
+          "hp": 3125,
+          "key": "base",
+          "title": "Aura Brawler"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 2.6x",
+            "tag": "BST"
+          },
+          "atk": 540,
+          "copies": 3,
+          "hp": 4094,
+          "key": "first",
+          "title": "Valor Striker"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 756,
+          "copies": 5,
+          "hp": 5098,
+          "key": "final",
+          "title": "Comet Punch"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 966,
+          "copies": 7,
+          "hp": 6514,
+          "key": "awakened",
+          "title": "Awakened Comet Punch"
+        }
+      ],
+      "id": "aura",
+      "name": "Aura Brawler",
+      "rarity": "Legendary",
+      "role": "Fighter",
+      "skill": {
+        "color": "#FFAA3C",
+        "desc": "The whole team hits 30% harder. Still works when not on your team",
+        "name": "RISING AURA"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 391,
+          "copies": 1,
+          "hp": 3125,
+          "key": "base",
+          "title": "Veil Sorcerer"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 12% max HP",
+            "tag": "HEL"
+          },
+          "atk": 191,
+          "copies": 3,
+          "hp": 7581,
+          "key": "first",
+          "title": "Shroud Keeper"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 332,
+          "copies": 5,
+          "hp": 9338,
+          "key": "final",
+          "title": "Sanctuary Veil"
+        },
+        {
+          "ability": {
+            "color": "#50F096",
+            "desc": "Heal pulse: every 3 s heals the whole team for 25% max HP",
+            "tag": "HEL"
+          },
+          "atk": 424,
+          "copies": 7,
+          "hp": 11932,
+          "key": "awakened",
+          "title": "Awakened Sanctuary Veil"
+        }
+      ],
+      "id": "veil",
+      "name": "Veil Sorcerer",
+      "rarity": "Legendary",
+      "role": "Tank",
+      "skill": {
+        "color": "#AA8CFF",
+        "desc": "Freezes every enemy in ice. Frozen enemies cannot move or hit, and break easily",
+        "name": "VOID FREEZE"
+      }
+    },
+    {
+      "forms": [
+        {
+          "atk": 391,
+          "copies": 1,
+          "hp": 3125,
+          "key": "base",
+          "title": "Bald Hero"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 2.6x",
+            "tag": "BST"
+          },
+          "atk": 540,
+          "copies": 3,
+          "hp": 4094,
+          "key": "first",
+          "title": "Punch Striker"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 699,
+          "copies": 5,
+          "hp": 5668,
+          "key": "final",
+          "title": "Punch Blast"
+        },
+        {
+          "ability": {
+            "color": "#FFF032",
+            "desc": "Burst: every 4th attack hits for 4.2x",
+            "tag": "BST"
+          },
+          "atk": 893,
+          "copies": 7,
+          "hp": 7242,
+          "key": "awakened",
+          "title": "Awakened Punch Blast"
+        }
+      ],
+      "id": "bald",
+      "name": "Bald Hero",
+      "rarity": "Legendary",
+      "role": "Fighter",
+      "skill": {
+        "color": "#F5DC78",
+        "desc": "A huge shockwave hit on every enemy",
+        "name": "ONE PUNCH"
+      }
+    }
+  ],
+  "pity": {
+    "epic": 20,
+    "legendary": 100
+  },
+  "rarities": [
+    {
+      "boosts": [
+        2,
+        4
+      ],
+      "color": "#AAAFBE",
+      "copies": [
+        3,
+        6,
+        13
+      ],
+      "name": "Common"
+    },
+    {
+      "boosts": [
+        2,
+        4
+      ],
+      "color": "#5AD26E",
+      "copies": [
+        3,
+        5,
+        9
+      ],
+      "name": "Uncommon"
+    },
+    {
+      "boosts": [
+        2,
+        4
+      ],
+      "color": "#50A0FF",
+      "copies": [
+        3,
+        5,
+        8
+      ],
+      "name": "Rare"
+    },
+    {
+      "boosts": [
+        2,
+        4
+      ],
+      "color": "#BE64FF",
+      "copies": [
+        3,
+        5,
+        9
+      ],
+      "name": "Epic"
+    },
+    {
+      "boosts": [
+        2,
+        4
+      ],
+      "color": "#FFC828",
+      "copies": [
+        3,
+        5,
+        7
+      ],
+      "name": "Legendary"
+    }
+  ],
+  "stages": [
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 1,
+      "elite": false,
+      "id": 1,
+      "power": 18,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 1,
+      "elite": false,
+      "id": 2,
+      "power": 452,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 1,
+      "elite": false,
+      "id": 3,
+      "power": 452,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 1,
+      "elite": false,
+      "id": 4,
+      "power": 465,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": true,
+      "chapter": 1,
+      "elite": false,
+      "id": 5,
+      "power": 689,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 2,
+      "elite": false,
+      "id": 6,
+      "power": 1066,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 2,
+      "elite": false,
+      "id": 7,
+      "power": 1109,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 2,
+      "elite": false,
+      "id": 8,
+      "power": 1300,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 2,
+      "elite": false,
+      "id": 9,
+      "power": 1437,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": true,
+      "chapter": 2,
+      "elite": false,
+      "id": 10,
+      "power": 1737,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 3,
+      "elite": false,
+      "id": 11,
+      "power": 1842,
+      "waves": 3
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 3,
+      "elite": true,
+      "id": 12,
+      "power": 2214,
+      "variety": {
+        "color": "#96E15A",
+        "desc": "Lots of little ones",
+        "tag": "TINY ARMY"
+      },
+      "waves": 4
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 3,
+      "elite": false,
+      "id": 13,
+      "power": 2471,
+      "variety": {
+        "color": "#FFE146",
+        "desc": "Fast enemies",
+        "tag": "RUSH"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 3,
+      "elite": true,
+      "id": 14,
+      "power": 2672,
+      "variety": {
+        "color": "#FF8250",
+        "desc": "A few big tough ones",
+        "tag": "BIG GUYS"
+      },
+      "waves": 2
+    },
+    {
+      "bonusStars": 5,
+      "boss": true,
+      "chapter": 3,
+      "elite": false,
+      "id": 15,
+      "power": 3459,
+      "variety": {
+        "color": "#FF6EBE",
+        "desc": "The boss calls friends",
+        "tag": "PALS"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 4,
+      "elite": false,
+      "id": 16,
+      "power": 3459,
+      "waves": 3
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 4,
+      "elite": true,
+      "id": 17,
+      "power": 4500,
+      "variety": {
+        "color": "#FF8250",
+        "desc": "A few big tough ones",
+        "tag": "BIG GUYS"
+      },
+      "waves": 2
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 4,
+      "elite": false,
+      "id": 18,
+      "power": 4639,
+      "variety": {
+        "color": "#96E15A",
+        "desc": "Lots of little ones",
+        "tag": "TINY ARMY"
+      },
+      "waves": 4
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 4,
+      "elite": true,
+      "id": 19,
+      "power": 5032,
+      "variety": {
+        "color": "#FFE146",
+        "desc": "Fast enemies",
+        "tag": "RUSH"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 5,
+      "boss": true,
+      "chapter": 4,
+      "elite": false,
+      "id": 20,
+      "power": 5404,
+      "variety": {
+        "color": "#FF6EBE",
+        "desc": "The boss calls friends",
+        "tag": "PALS"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 5,
+      "elite": false,
+      "id": 21,
+      "power": 6136,
+      "variety": {
+        "color": "#FFE146",
+        "desc": "Fast enemies",
+        "tag": "RUSH"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 5,
+      "elite": true,
+      "id": 22,
+      "power": 6276,
+      "variety": {
+        "color": "#96E15A",
+        "desc": "Lots of little ones",
+        "tag": "TINY ARMY"
+      },
+      "waves": 4
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 5,
+      "elite": false,
+      "id": 23,
+      "power": 7965,
+      "variety": {
+        "color": "#FF8250",
+        "desc": "A few big tough ones",
+        "tag": "BIG GUYS"
+      },
+      "waves": 2
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 5,
+      "elite": true,
+      "id": 24,
+      "power": 8061,
+      "waves": 3
+    },
+    {
+      "bonusStars": 5,
+      "boss": true,
+      "chapter": 5,
+      "elite": false,
+      "id": 25,
+      "power": 8314,
+      "variety": {
+        "color": "#FF6EBE",
+        "desc": "The boss calls friends",
+        "tag": "PALS"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 6,
+      "elite": false,
+      "id": 26,
+      "power": 8566,
+      "variety": {
+        "color": "#96E15A",
+        "desc": "Lots of little ones",
+        "tag": "TINY ARMY"
+      },
+      "waves": 4
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 6,
+      "elite": true,
+      "id": 27,
+      "power": 9070,
+      "variety": {
+        "color": "#FFE146",
+        "desc": "Fast enemies",
+        "tag": "RUSH"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 6,
+      "elite": false,
+      "id": 28,
+      "power": 9215,
+      "waves": 3
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 6,
+      "elite": true,
+      "id": 29,
+      "power": 9632,
+      "variety": {
+        "color": "#FF8250",
+        "desc": "A few big tough ones",
+        "tag": "BIG GUYS"
+      },
+      "waves": 2
+    },
+    {
+      "bonusStars": 5,
+      "boss": true,
+      "chapter": 6,
+      "elite": false,
+      "id": 30,
+      "power": 10530,
+      "variety": {
+        "color": "#FF6EBE",
+        "desc": "The boss calls friends",
+        "tag": "PALS"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 7,
+      "elite": false,
+      "id": 31,
+      "power": 11034,
+      "variety": {
+        "color": "#FF8250",
+        "desc": "A few big tough ones",
+        "tag": "BIG GUYS"
+      },
+      "waves": 2
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 7,
+      "elite": true,
+      "id": 32,
+      "power": 11360,
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 7,
+      "elite": false,
+      "id": 33,
+      "power": 11678,
+      "variety": {
+        "color": "#96E15A",
+        "desc": "Lots of little ones",
+        "tag": "TINY ARMY"
+      },
+      "waves": 4
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 7,
+      "elite": true,
+      "id": 34,
+      "power": 13340,
+      "variety": {
+        "color": "#FFE146",
+        "desc": "Fast enemies",
+        "tag": "RUSH"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 5,
+      "boss": true,
+      "chapter": 7,
+      "elite": false,
+      "id": 35,
+      "power": 16301,
+      "variety": {
+        "color": "#FF6EBE",
+        "desc": "The boss calls friends",
+        "tag": "PALS"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 8,
+      "elite": false,
+      "id": 36,
+      "power": 16717,
+      "variety": {
+        "color": "#FFE146",
+        "desc": "Fast enemies",
+        "tag": "RUSH"
+      },
+      "waves": 3
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 8,
+      "elite": true,
+      "id": 37,
+      "power": 18761,
+      "variety": {
+        "color": "#FF8250",
+        "desc": "A few big tough ones",
+        "tag": "BIG GUYS"
+      },
+      "waves": 2
+    },
+    {
+      "bonusStars": 0,
+      "boss": false,
+      "chapter": 8,
+      "elite": false,
+      "id": 38,
+      "power": 19179,
+      "variety": {
+        "color": "#96E15A",
+        "desc": "Lots of little ones",
+        "tag": "TINY ARMY"
+      },
+      "waves": 4
+    },
+    {
+      "bonusStars": 2,
+      "boss": false,
+      "chapter": 8,
+      "elite": true,
+      "id": 39,
+      "power": 20629,
+      "waves": 3
+    },
+    {
+      "bonusStars": 5,
+      "boss": true,
+      "chapter": 8,
+      "elite": false,
+      "id": 40,
+      "power": 23086,
+      "variety": {
+        "color": "#FF6EBE",
+        "desc": "The boss calls friends",
+        "tag": "PALS"
+      },
+      "waves": 3
+    }
+  ],
+  "teamSize": 5
+}
