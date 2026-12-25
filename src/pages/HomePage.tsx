@@ -34,6 +34,9 @@ export function HomePage() {
         </div>
       </section>
 
+      <h2>Codes</h2>
+      <CodesBox />
+
       <div className="tiles">
         {tiles.map((t) => (
           <Link key={t.label} to={t.to} className="card tile">
@@ -42,9 +45,6 @@ export function HomePage() {
           </Link>
         ))}
       </div>
-
-      <h2>Codes</h2>
-      <CodesBox />
 
       <h2>Guides</h2>
       <div className="guide-grid">
