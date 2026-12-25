@@ -27,10 +27,17 @@ export function HomePage() {
             <Link className="btn" to="/codes">Codes</Link>
           </p>
         </div>
-        <div className="home-team" aria-hidden="true">
-          {["straw", "aura", "bald", "veil", "moon"].map((id) => (
-            <Sprite key={id} id={id} />
-          ))}
+        <div className="showcase">
+          {["aura", "veil", "bald"].map((id) => {
+            const hero = wiki.heroes.find((h) => h.id === id)!;
+            return (
+              <Link key={id} to={`/heroes/${id}`} className="show-card" style={rarityStyle(hero.rarity)}>
+                <Sprite id={id} form="base" />
+                <strong>{hero.name}</strong>
+                <small>{hero.rarity}</small>
+              </Link>
+            );
+          })}
         </div>
       </section>
 
