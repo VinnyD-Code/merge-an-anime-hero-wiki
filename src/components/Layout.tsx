@@ -1,5 +1,5 @@
 import { Link, NavLink, Outlet } from "react-router-dom";
-import { asset, pages, UPDATED, wiki } from "../lib/wiki";
+import { asset, pages, PLAY_URL, UPDATED, wiki } from "../lib/wiki";
 import { PageIcon } from "./PageIcon";
 import { Search } from "./Search";
 
@@ -26,6 +26,11 @@ export function Layout() {
             ))}
           </nav>
           <Search />
+          {PLAY_URL && (
+            <a className="btn gold play" href={PLAY_URL} target="_blank" rel="noreferrer">
+              Play<span className="long"> on Roblox</span>
+            </a>
+          )}
         </div>
       </header>
       <main id="main" className="shell">
@@ -37,6 +42,11 @@ export function Layout() {
             <strong>Merge an Anime Guardian Wiki</strong>
             <p>A guide to the Roblox game. Numbers can change with game updates.</p>
             <p>Last updated {UPDATED}</p>
+            {PLAY_URL && (
+              <a href={PLAY_URL} target="_blank" rel="noreferrer">
+                Play on Roblox
+              </a>
+            )}
           </div>
           <div>
             <b>Pages</b>

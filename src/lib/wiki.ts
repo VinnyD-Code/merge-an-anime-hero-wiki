@@ -6,6 +6,8 @@ export type Hero = (typeof data.heroes)[number];
 export type FormKey = "base" | "first" | "final" | "awakened";
 
 export const UPDATED = "Dec 25, 2026";
+/** The game's Roblox page. The "Play on Roblox" links stay hidden while this is empty. */
+export const PLAY_URL: string = "";
 export const raritiesTopDown = [...data.rarities].reverse();
 /** Rarest first, the order every list and the previous/next links use. */
 export const heroesByRarity = raritiesTopDown.flatMap((r) => data.heroes.filter((h) => h.rarity === r.name));

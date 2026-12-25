@@ -25,9 +25,8 @@ export function HeroDetailPage() {
   const index = heroesByRarity.findIndex((h) => h.id === id);
   const hero = heroesByRarity[index];
   if (!hero) return <NotFoundPage />;
-  const count = heroesByRarity.length;
-  const prev = heroesByRarity[(index + count - 1) % count];
-  const next = heroesByRarity[(index + 1) % count];
+  const prev = heroesByRarity[index - 1];
+  const next = heroesByRarity[index + 1];
   const top = hero.forms[3];
   return (
     <div style={rarityStyle(hero.rarity)}>
@@ -106,8 +105,8 @@ export function HeroDetailPage() {
           </div>
         </div>
         <nav className="pager">
-          <Link className="btn" to={`/heroes/${prev.id}`}>← {prev.name}</Link>
-          <Link className="btn" to={`/heroes/${next.id}`}>{next.name} →</Link>
+          {prev && <Link className="btn" to={`/heroes/${prev.id}`}>← {prev.name}</Link>}
+          {next && <Link className="btn next" to={`/heroes/${next.id}`}>{next.name} →</Link>}
         </nav>
       </Page>
     </div>
