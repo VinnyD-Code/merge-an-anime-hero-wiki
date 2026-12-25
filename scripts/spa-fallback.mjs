@@ -15,6 +15,10 @@ console.log("Wrote dist/404.html for static-host routing");
 // A real file per route, so direct links answer 200 instead of going through 404.html.
 const wiki = JSON.parse(fs.readFileSync(path.resolve(dist, "..", "src/data/wiki.json"), "utf8"));
 const routes = ["heroes", "summon", "stages", "guide", "codes", ...wiki.heroes.map((h) => `heroes/${h.id}`)];
-fs.mkdirSync(path.join(dist, "heroes"), { recursive: true });
-for (const route of routes) fs.copyFileSync(index, path.join(dist, `${route}.html`));
+// Both /name and /name/ must answer 200.
+for (const route of routes) {
+  fs.mkdirSync(path.join(dist, route), { recursive: true });
+  fs.copyFileSync(index, path.join(dist, `${route}.html`));
+  fs.copyFileSync(index, path.join(dist, route, "index.html"));
+}
 console.log(`Wrote ${routes.length} route pages`);

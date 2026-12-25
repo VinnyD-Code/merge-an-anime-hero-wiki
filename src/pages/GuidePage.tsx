@@ -1,36 +1,51 @@
+import { Link } from "react-router-dom";
+import { Page } from "../components/Page";
 import { raritiesTopDown, rarityStyle, wiki } from "../lib/wiki";
+
+const toc = [
+  { id: "basics", label: "The basics" },
+  { id: "copies", label: "Copies you need" },
+  { id: "roles", label: "Tanks and fighters" },
+];
 
 export function GuidePage() {
   return (
-    <>
-      <h1>How to play</h1>
-      <ul className="facts">
-        <li>Summon heroes at the Altar with Summon Stars.</li>
+    <Page title="How to play" toc={toc} intro="Summon heroes, merge copies and build a team that can break the gate.">
+      <h2 id="basics">The basics</h2>
+      <ol>
+        <li>Summon heroes at the <Link to="/summon">Altar</Link> with Summon Stars.</li>
         <li>Copies of the same hero merge and give it stars.</li>
-        <li>Your team holds up to {wiki.teamSize} heroes. Mix tanks, which soak up hits, with fighters, which hit hard.</li>
-        <li>Each hero upgrades twice, then can be Awakened for a bigger jump and its own special skill.</li>
-      </ul>
-      <h2>Copies you need</h2>
+        <li>Each hero upgrades twice. Every upgrade changes its look and strengthens its skill.</li>
+        <li>After that it can be Awakened for a bigger jump and its own special skill.</li>
+        <li>Take up to {wiki.teamSize} heroes into the <Link to="/stages">stages</Link>.</li>
+      </ol>
+      <h2 id="copies">Copies you need</h2>
       <p>Total copies of one hero, counting the first.</p>
-      {raritiesTopDown.map((r) => (
-        <section key={r.name} className="card copy-card" style={rarityStyle(r.name)}>
-          <h3>{r.name}</h3>
-          <dl>
-            <div>
-              <dt>First upgrade</dt>
-              <dd>{r.copies[0]}</dd>
-            </div>
-            <div>
-              <dt>Final upgrade</dt>
-              <dd>{r.copies[1]}</dd>
-            </div>
-            <div>
-              <dt>Awakened</dt>
-              <dd>{r.copies[2]}</dd>
-            </div>
-          </dl>
-        </section>
-      ))}
-    </>
+      <table>
+        <thead>
+          <tr>
+            <th>Rarity</th>
+            <th className="num">First upgrade</th>
+            <th className="num">Final upgrade</th>
+            <th className="num">Awakened</th>
+          </tr>
+        </thead>
+        <tbody>
+          {raritiesTopDown.map((r) => (
+            <tr key={r.name} style={rarityStyle(r.name)}>
+              <th className="rarity">{r.name}</th>
+              {r.copies.map((c, i) => (
+                <td key={i} className="num">{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <h2 id="roles">Tanks and fighters</h2>
+      <p>Tanks soak up hits. Fighters hit hard but have less health. A team wants both.</p>
+      <p>
+        <Link to="/heroes?role=Tank">See the tanks</Link> · <Link to="/heroes?role=Fighter">See the fighters</Link>
+      </p>
+    </Page>
   );
 }

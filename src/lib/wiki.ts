@@ -5,11 +5,26 @@ export const wiki = data;
 export type Hero = (typeof data.heroes)[number];
 export type FormKey = "base" | "first" | "final" | "awakened";
 
+export const UPDATED = "Dec 25, 2026";
 export const raritiesTopDown = [...data.rarities].reverse();
+/** Rarest first, the order every list and the previous/next links use. */
+export const heroesByRarity = raritiesTopDown.flatMap((r) => data.heroes.filter((h) => h.rarity === r.name));
+
+export const pages = [
+  { to: "/heroes", title: "Heroes", icon: "straw-final.png", sprite: true, text: `All ${data.heroes.length} heroes: forms, HP, ATK and skills.` },
+  { to: "/summon", title: "Summon", icon: "altar5.png", sprite: false, text: "Altar odds for LV1 to LV5 and the guarantees." },
+  { to: "/stages", title: "Stages", icon: "crab-king.png", sprite: false, text: `World 1: ${data.stages.length} stages, bosses and recommended power.` },
+  { to: "/guide", title: "Guide", icon: "telepath-final.png", sprite: true, text: "Merging, upgrades, Awakened and copies needed." },
+  { to: "/codes", title: "Codes", icon: "notebook-final.png", sprite: true, text: "How to redeem, and every announced code." },
+];
 
 export function rarityStyle(name: string): CSSProperties {
-  const color = data.rarities.find((r) => r.name === name)?.color ?? "#ccc";
-  return { "--rc": color } as CSSProperties;
+  const color = data.rarities.find((r) => r.name === name)?.color;
+  return (color ? { "--rc": color } : {}) as CSSProperties;
+}
+
+export function rarityOf(name: string) {
+  return data.rarities.find((r) => r.name === name)!;
 }
 
 export function formatNum(n: number): string {

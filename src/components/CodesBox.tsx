@@ -1,28 +1,47 @@
 import { useState } from "react";
-/** Public codes only. Add one here once it has been announced. */
-const codes: string[] = [];
+import { UPDATED } from "../lib/wiki";
+
+/** Public codes only. Add one here once its exact name and reward have been announced. */
+const codes = [
+  { code: "RELEASE", reward: "20 Summon Stars (10 summons at Altar LV1)" },
+  { code: "GUARDIAN", reward: "Starter coins and XP items" },
+];
 
 export function CodesBox() {
   const [copied, setCopied] = useState("");
   return (
     <section className="codes-box">
-      <h2>Codes</h2>
-      {codes.length === 0 ? (
-        <p>
-          <strong>No codes yet.</strong> Check back here, or look under MORE → CODES in the game.
-        </p>
-      ) : (
+      <div>
         <ul>
-          {codes.map((code) => (
+          {codes.map(({ code, reward }) => (
             <li key={code}>
-              <code>{code}</code>
-              <button type="button" onClick={() => navigator.clipboard.writeText(code).then(() => setCopied(code))}>
+              <div>
+                <code>{code}</code>
+                <span>{reward}</span>
+              </div>
+              <button type="button" className="btn gold" aria-label={`Copy ${code}`} onClick={() => navigator.clipboard.writeText(code).then(() => setCopied(code))}>
                 {copied === code ? "Copied" : "Copy"}
               </button>
             </li>
           ))}
         </ul>
-      )}
+        <p className="checked">Each code works once per player, after the tutorial. Last checked {UPDATED}.</p>
+      </div>
+      <div>
+        <b>How to redeem</b>
+      <ol className="redeem">
+        <li>
+          In the game, tap <kbd>MORE</kbd>
+        </li>
+        <li>
+          Open <kbd>CODES</kbd>
+        </li>
+        <li>Type the code</li>
+        <li>
+          Press <kbd>REDEEM</kbd>
+        </li>
+      </ol>
+      </div>
     </section>
   );
 }

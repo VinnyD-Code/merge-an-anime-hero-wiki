@@ -1,10 +1,10 @@
 import { CodesBox } from "../components/CodesBox";
+import { Page } from "../components/Page";
 
 export function CodesPage() {
   return (
-    <>
-      <h1>Codes</h1>
+    <Page title="Codes" intro="Free rewards you can redeem in the game.">
       <CodesBox />
-    </>
+    </Page>
   );
 }

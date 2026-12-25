@@ -1,12 +1,7 @@
-import { NavLink, Outlet } from "react-router-dom";
-
-const links = [
-  { to: "/heroes", label: "Heroes", icon: "⚔" },
-  { to: "/summon", label: "Summon", icon: "★" },
-  { to: "/stages", label: "Stages", icon: "⚑" },
-  { to: "/guide", label: "Guide", icon: "?" },
-  { to: "/codes", label: "Codes", icon: "#" },
-];
+import { Link, NavLink, Outlet } from "react-router-dom";
+import { asset, pages, UPDATED, wiki } from "../lib/wiki";
+import { PageIcon } from "./PageIcon";
+import { Search } from "./Search";
 
 export function Layout() {
   return (
@@ -15,27 +10,57 @@ export function Layout() {
         Skip to content
       </a>
       <header className="topbar">
-        <NavLink to="/" className="brand">
-          <strong>Merge an Anime Guardian</strong>
-          <span>Fan wiki</span>
-        </NavLink>
-        <nav className="top-links" aria-label="Primary">
-          {links.map((link) => (
-            <NavLink key={link.to} to={link.to}>
-              {link.label}
-            </NavLink>
-          ))}
-        </nav>
+        <div className="shell">
+          <Link to="/" className="brand">
+            <span className="icon" style={{ backgroundImage: `url(${asset("crab-king.png")})` }} />
+            <span>
+              <strong>Merge an Anime Guardian</strong>
+              <small>Wiki</small>
+            </span>
+          </Link>
+          <nav className="top-links" aria-label="Primary">
+            {pages.map((p) => (
+              <NavLink key={p.to} to={p.to}>
+                {p.title}
+              </NavLink>
+            ))}
+          </nav>
+          <Search />
+        </div>
       </header>
-      <main id="main" className="wrap">
+      <main id="main" className="shell">
         <Outlet />
-        <p className="footer">A wiki for the Roblox game Merge an Anime Guardian. Numbers can change with game updates.</p>
       </main>
-      <nav className="bottom-nav" aria-label="Primary">
-        {links.map((link) => (
-          <NavLink key={link.to} to={link.to}>
-            <b aria-hidden="true">{link.icon}</b>
-            {link.label}
+      <footer className="footer">
+        <div className="shell">
+          <div>
+            <strong>Merge an Anime Guardian Wiki</strong>
+            <p>A guide to the Roblox game. Numbers can change with game updates.</p>
+            <p>Last updated {UPDATED}</p>
+          </div>
+          <div>
+            <b>Pages</b>
+            {pages.map((p) => (
+              <Link key={p.to} to={p.to}>
+                {p.title}
+              </Link>
+            ))}
+          </div>
+          <div>
+            <b>Heroes by rarity</b>
+            {[...wiki.rarities].reverse().map((r) => (
+              <Link key={r.name} to={`/heroes?rarity=${r.name}`}>
+                {r.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </footer>
+      <nav className="bottom-nav" aria-label="Sections">
+        {pages.map((p) => (
+          <NavLink key={p.to} to={p.to}>
+            <PageIcon page={p} size={32} />
+            {p.title}
           </NavLink>
         ))}
       </nav>
