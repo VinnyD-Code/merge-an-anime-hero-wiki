@@ -282,7 +282,7 @@
       "role": "Tank",
       "skill": {
         "color": "#B4BED2",
-        "desc": "Team gets more health, even when resting",
+        "desc": "Team gets more health and a shell that blocks hits, even when resting",
         "name": "DEDUCTION"
       }
     },
@@ -1478,486 +1478,779 @@
       "name": "Legendary"
     }
   ],
+  "rewards": {
+    "endlessStage": 10,
+    "giftLevels": 6,
+    "giftStage": 5,
+    "replayWavesPerStar": 3,
+    "starsPerBoss": 2,
+    "starsPerWave": 1,
+    "xpPerCoin": 2.25
+  },
   "stages": [
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 1,
+      "coinPerKill": 5,
       "elite": false,
       "id": 1,
       "power": 18,
-      "waves": 3
+      "sky": "morning",
+      "waves": [
+        3,
+        5,
+        7
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 1,
+      "coinPerKill": 6,
       "elite": false,
       "id": 2,
       "power": 452,
-      "waves": 3
+      "sky": "morning",
+      "waves": [
+        3,
+        5,
+        7
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 1,
+      "coinPerKill": 7,
       "elite": false,
       "id": 3,
       "power": 452,
-      "waves": 3
+      "sky": "noon",
+      "waves": [
+        3,
+        5,
+        7
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 1,
+      "coinPerKill": 8,
       "elite": false,
       "id": 4,
       "power": 465,
-      "waves": 3
+      "sky": "noon",
+      "waves": [
+        4,
+        6,
+        8
+      ]
     },
     {
       "bonusStars": 0,
       "boss": true,
+      "bossHp": 7786,
       "chapter": 1,
+      "coinPerKill": 9,
       "elite": false,
       "id": 5,
       "power": 689,
-      "waves": 3
+      "sky": "sunset",
+      "waves": [
+        4,
+        6,
+        8
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 2,
+      "coinPerKill": 10,
       "elite": false,
       "id": 6,
       "power": 1066,
-      "waves": 3
+      "sky": "dusk",
+      "waves": [
+        4,
+        6,
+        8
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 2,
+      "coinPerKill": 11,
       "elite": false,
       "id": 7,
       "power": 1109,
-      "waves": 3
+      "sky": "dusk",
+      "waves": [
+        5,
+        7,
+        9
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 2,
+      "coinPerKill": 12,
       "elite": false,
       "id": 8,
       "power": 1300,
-      "waves": 3
+      "sky": "night",
+      "waves": [
+        5,
+        7,
+        9
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 2,
+      "coinPerKill": 13,
       "elite": false,
       "id": 9,
       "power": 1437,
-      "waves": 3
+      "sky": "night",
+      "waves": [
+        5,
+        7,
+        9
+      ]
     },
     {
       "bonusStars": 0,
       "boss": true,
+      "bossHp": 45217,
       "chapter": 2,
+      "coinPerKill": 14,
       "elite": false,
       "id": 10,
       "power": 1737,
-      "waves": 3
+      "sky": "bloodmoon",
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 3,
+      "coinPerKill": 15,
       "elite": false,
       "id": 11,
       "power": 1842,
-      "waves": 3
+      "sky": "morning",
+      "tint": "#FFC8BE",
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 3,
+      "coinPerKill": 7,
       "elite": true,
       "id": 12,
       "power": 2214,
+      "sky": "morning",
+      "tint": "#FFC8BE",
       "variety": {
         "color": "#96E15A",
         "desc": "Lots of little ones",
         "tag": "TINY ARMY"
       },
-      "waves": 4
+      "waves": [
+        10,
+        12,
+        14,
+        16
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 3,
+      "coinPerKill": 17,
       "elite": false,
       "id": 13,
       "power": 2471,
+      "sky": "noon",
+      "tint": "#FFC8BE",
       "variety": {
         "color": "#FFE146",
         "desc": "Fast enemies",
         "tag": "RUSH"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 3,
+      "coinPerKill": 64,
       "elite": true,
       "id": 14,
       "power": 2672,
+      "sky": "noon",
+      "tint": "#FFC8BE",
       "variety": {
         "color": "#FF8250",
         "desc": "A few big tough ones",
         "tag": "BIG GUYS"
       },
-      "waves": 2
+      "waves": [
+        3,
+        4
+      ]
     },
     {
       "bonusStars": 5,
       "boss": true,
+      "bossHp": 95347,
       "chapter": 3,
+      "coinPerKill": 20,
       "elite": false,
+      "helpers": 5,
       "id": 15,
       "power": 3459,
+      "sky": "sunset",
+      "tint": "#FFC8BE",
       "variety": {
         "color": "#FF6EBE",
         "desc": "The boss calls friends",
         "tag": "PALS"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 4,
+      "coinPerKill": 22,
       "elite": false,
       "id": 16,
       "power": 3459,
-      "waves": 3
+      "sky": "dusk",
+      "tint": "#BED7FF",
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 4,
+      "coinPerKill": 79,
       "elite": true,
       "id": 17,
       "power": 4500,
+      "sky": "dusk",
+      "tint": "#BED7FF",
       "variety": {
         "color": "#FF8250",
         "desc": "A few big tough ones",
         "tag": "BIG GUYS"
       },
-      "waves": 2
+      "waves": [
+        3,
+        4
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 4,
+      "coinPerKill": 11,
       "elite": false,
       "id": 18,
       "power": 4639,
+      "sky": "night",
+      "tint": "#BED7FF",
       "variety": {
         "color": "#96E15A",
         "desc": "Lots of little ones",
         "tag": "TINY ARMY"
       },
-      "waves": 4
+      "waves": [
+        10,
+        12,
+        14,
+        16
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 4,
+      "coinPerKill": 27,
       "elite": true,
       "id": 19,
       "power": 5032,
+      "sky": "night",
+      "tint": "#BED7FF",
       "variety": {
         "color": "#FFE146",
         "desc": "Fast enemies",
         "tag": "RUSH"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 5,
       "boss": true,
+      "bossHp": 203255,
       "chapter": 4,
+      "coinPerKill": 29,
       "elite": false,
+      "helpers": 5,
       "id": 20,
       "power": 5404,
+      "sky": "bloodmoon",
+      "tint": "#BED7FF",
       "variety": {
         "color": "#FF6EBE",
         "desc": "The boss calls friends",
         "tag": "PALS"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 5,
+      "coinPerKill": 31,
       "elite": false,
       "id": 21,
       "power": 6136,
+      "sky": "morning",
+      "tint": "#FFEB96",
       "variety": {
         "color": "#FFE146",
         "desc": "Fast enemies",
         "tag": "RUSH"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 5,
+      "coinPerKill": 15,
       "elite": true,
       "id": 22,
       "power": 6276,
+      "sky": "morning",
+      "tint": "#FFEB96",
       "variety": {
         "color": "#96E15A",
         "desc": "Lots of little ones",
         "tag": "TINY ARMY"
       },
-      "waves": 4
+      "waves": [
+        10,
+        12,
+        14,
+        16
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 5,
+      "coinPerKill": 122,
       "elite": false,
       "id": 23,
-      "power": 7965,
+      "power": 6580,
+      "sky": "noon",
+      "tint": "#FFEB96",
       "variety": {
         "color": "#FF8250",
         "desc": "A few big tough ones",
         "tag": "BIG GUYS"
       },
-      "waves": 2
+      "waves": [
+        3,
+        4
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 5,
+      "coinPerKill": 38,
       "elite": true,
       "id": 24,
-      "power": 8061,
-      "waves": 3
+      "power": 7085,
+      "sky": "noon",
+      "tint": "#FFEB96",
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 5,
       "boss": true,
+      "bossHp": 433779,
       "chapter": 5,
+      "coinPerKill": 41,
       "elite": false,
+      "helpers": 5,
       "id": 25,
-      "power": 8314,
+      "power": 7528,
+      "sky": "sunset",
+      "tint": "#FFEB96",
       "variety": {
         "color": "#FF6EBE",
         "desc": "The boss calls friends",
         "tag": "PALS"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 6,
+      "coinPerKill": 20,
       "elite": false,
       "id": 26,
-      "power": 8566,
+      "power": 7905,
+      "sky": "dusk",
+      "tint": "#DCB9FF",
       "variety": {
         "color": "#96E15A",
         "desc": "Lots of little ones",
         "tag": "TINY ARMY"
       },
-      "waves": 4
+      "waves": [
+        10,
+        12,
+        14,
+        16
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 6,
+      "coinPerKill": 48,
       "elite": true,
       "id": 27,
-      "power": 9070,
+      "power": 8285,
+      "sky": "dusk",
+      "tint": "#DCB9FF",
       "variety": {
         "color": "#FFE146",
         "desc": "Fast enemies",
         "tag": "RUSH"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 6,
+      "coinPerKill": 51,
       "elite": false,
       "id": 28,
-      "power": 9215,
-      "waves": 3
+      "power": 8531,
+      "sky": "night",
+      "tint": "#DCB9FF",
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 6,
+      "coinPerKill": 189,
       "elite": true,
       "id": 29,
-      "power": 9632,
+      "power": 8739,
+      "sky": "night",
+      "tint": "#DCB9FF",
       "variety": {
         "color": "#FF8250",
         "desc": "A few big tough ones",
         "tag": "BIG GUYS"
       },
-      "waves": 2
+      "waves": [
+        3,
+        4
+      ]
     },
     {
       "bonusStars": 5,
       "boss": true,
+      "bossHp": 812023,
       "chapter": 6,
+      "coinPerKill": 59,
       "elite": false,
+      "helpers": 5,
       "id": 30,
-      "power": 10530,
+      "power": 9287,
+      "sky": "bloodmoon",
+      "tint": "#DCB9FF",
       "variety": {
         "color": "#FF6EBE",
         "desc": "The boss calls friends",
         "tag": "PALS"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 7,
+      "coinPerKill": 218,
       "elite": false,
       "id": 31,
-      "power": 11034,
+      "power": 9827,
+      "sky": "morning",
+      "tint": "#FFA0A0",
       "variety": {
         "color": "#FF8250",
         "desc": "A few big tough ones",
         "tag": "BIG GUYS"
       },
-      "waves": 2
+      "waves": [
+        3,
+        4
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 7,
+      "coinPerKill": 68,
       "elite": true,
       "id": 32,
-      "power": 11360,
-      "waves": 3
+      "power": 10189,
+      "sky": "morning",
+      "tint": "#FFA0A0",
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 7,
+      "coinPerKill": 34,
       "elite": false,
       "id": 33,
-      "power": 11678,
+      "power": 10786,
+      "sky": "noon",
+      "tint": "#FFA0A0",
       "variety": {
         "color": "#96E15A",
         "desc": "Lots of little ones",
         "tag": "TINY ARMY"
       },
-      "waves": 4
+      "waves": [
+        10,
+        12,
+        14,
+        16
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 7,
+      "coinPerKill": 79,
       "elite": true,
       "id": 34,
-      "power": 13340,
+      "power": 11594,
+      "sky": "noon",
+      "tint": "#FFA0A0",
       "variety": {
         "color": "#FFE146",
         "desc": "Fast enemies",
         "tag": "RUSH"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 5,
       "boss": true,
+      "bossHp": 1758776,
       "chapter": 7,
+      "coinPerKill": 85,
       "elite": false,
+      "helpers": 5,
       "id": 35,
-      "power": 16301,
+      "power": 12374,
+      "sky": "sunset",
+      "tint": "#FFA0A0",
       "variety": {
         "color": "#FF6EBE",
         "desc": "The boss calls friends",
         "tag": "PALS"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 8,
+      "coinPerKill": 91,
       "elite": false,
       "id": 36,
-      "power": 16717,
+      "power": 12773,
+      "sky": "dusk",
+      "tint": "#AAAAD2",
       "variety": {
         "color": "#FFE146",
         "desc": "Fast enemies",
         "tag": "RUSH"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 8,
+      "coinPerKill": 337,
       "elite": true,
       "id": 37,
-      "power": 18761,
+      "power": 15916,
+      "sky": "dusk",
+      "tint": "#AAAAD2",
       "variety": {
         "color": "#FF8250",
         "desc": "A few big tough ones",
         "tag": "BIG GUYS"
       },
-      "waves": 2
+      "waves": [
+        3,
+        4
+      ]
     },
     {
       "bonusStars": 0,
       "boss": false,
       "chapter": 8,
+      "coinPerKill": 49,
       "elite": false,
       "id": 38,
-      "power": 19179,
+      "power": 16607,
+      "sky": "night",
+      "tint": "#AAAAD2",
       "variety": {
         "color": "#96E15A",
         "desc": "Lots of little ones",
         "tag": "TINY ARMY"
       },
-      "waves": 4
+      "waves": [
+        10,
+        12,
+        14,
+        16
+      ]
     },
     {
       "bonusStars": 2,
       "boss": false,
       "chapter": 8,
+      "coinPerKill": 114,
       "elite": true,
       "id": 39,
-      "power": 20629,
-      "waves": 3
+      "power": 17748,
+      "sky": "night",
+      "tint": "#AAAAD2",
+      "waves": [
+        6,
+        8,
+        10
+      ]
     },
     {
       "bonusStars": 5,
       "boss": true,
+      "bossHp": 4018735,
       "chapter": 8,
+      "coinPerKill": 122,
       "elite": false,
+      "helpers": 5,
       "id": 40,
-      "power": 23086,
+      "power": 20029,
+      "sky": "bloodmoon",
+      "tint": "#AAAAD2",
       "variety": {
         "color": "#FF6EBE",
         "desc": "The boss calls friends",
         "tag": "PALS"
       },
-      "waves": 3
+      "waves": [
+        6,
+        8,
+        10
+      ]
     }
   ],
   "teamSize": 5

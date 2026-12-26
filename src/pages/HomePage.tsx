@@ -5,14 +5,6 @@ import { Sprite } from "../components/Sprite";
 import { asset, pages, rarityStyle, raritiesTopDown, wiki } from "../lib/wiki";
 
 const chapters = new Set(wiki.stages.map((s) => s.chapter)).size;
-const tiles = [
-  { n: wiki.heroes.length, label: "heroes", to: "/heroes" },
-  { n: wiki.rarities.length, label: "rarities", to: "/heroes" },
-  { n: wiki.altar.length, label: "altar levels", to: "/summon" },
-  { n: wiki.stages.length, label: "World 1 stages", to: "/stages" },
-  { n: wiki.teamSize, label: "heroes per team", to: "/guide" },
-];
-
 export function HomePage() {
   return (
     <>
@@ -44,15 +36,6 @@ export function HomePage() {
       <p>
         <Link to="/heroes">See all {wiki.heroes.length} heroes →</Link>
       </p>
-
-      <div className="tiles">
-        {tiles.map((t) => (
-          <Link key={t.label} to={t.to} className="card tile">
-            <b>{t.n}</b>
-            {t.label}
-          </Link>
-        ))}
-      </div>
 
       <h2>Guides</h2>
       <div className="guide-grid">
