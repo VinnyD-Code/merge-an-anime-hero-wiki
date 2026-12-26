@@ -1,6 +1,6 @@
 import { Link, NavLink, Outlet } from "react-router-dom";
 import { asset, pages, PLAY_URL, UPDATED, wiki } from "../lib/wiki";
-import { PageIcon } from "./PageIcon";
+import { NavIcon } from "./NavIcon";
 import { Search } from "./Search";
 
 export function Layout() {
@@ -69,7 +69,7 @@ export function Layout() {
       <nav className="bottom-nav" aria-label="Sections">
         {pages.map((p) => (
           <NavLink key={p.to} to={p.to}>
-            <PageIcon page={p} size={32} />
+            <NavIcon to={p.to} />
             {p.title}
           </NavLink>
         ))}
