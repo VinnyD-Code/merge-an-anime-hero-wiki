@@ -9,7 +9,7 @@ export function HomePage() {
   return (
     <>
       <section className="home-hero" style={{ backgroundImage: `url(${asset("pier.png")})` }}>
-        <h1>Merge an Anime Guardian Wiki</h1>
+        <h1>Merge an Anime Hero Wiki</h1>
         <p>Heroes, summon odds, stages and codes.</p>
         <div className="ctas">
           <Link className="btn gold" to="/heroes">Browse Heroes</Link>

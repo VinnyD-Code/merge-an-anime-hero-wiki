@@ -4,7 +4,7 @@ import { UPDATED } from "../lib/wiki";
 /** Public codes only. Add one here once its exact name and reward have been announced. */
 const codes = [
   { code: "RELEASE", reward: "20 Summon Stars (10 summons at Altar LV1)" },
-  { code: "GUARDIAN", reward: "Starter coins and XP items" },
+  { code: "HERO", reward: "Starter coins and XP items" },
 ];
 
 export function CodesBox() {

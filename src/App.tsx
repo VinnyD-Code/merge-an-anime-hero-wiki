@@ -11,7 +11,7 @@ import { NotFoundPage } from "./pages/NotFoundPage";
 import { StagesPage } from "./pages/StagesPage";
 import { SummonPage } from "./pages/SummonPage";
 
-const SITE = "Merge an Anime Guardian Wiki";
+const SITE = "Merge an Anime Hero Wiki";
 
 export default function App() {
   const { pathname, hash } = useLocation();

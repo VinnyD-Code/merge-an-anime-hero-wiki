@@ -858,7 +858,7 @@
         {
           "ability": {
             "color": "#FF69D2",
-            "desc": "Taunt: enemies attack this guardian first, takes 35% less damage",
+            "desc": "Taunt: enemies attack this hero first, takes 35% less damage",
             "tag": "TNT"
           },
           "atk": 31,
@@ -870,7 +870,7 @@
         {
           "ability": {
             "color": "#FF69D2",
-            "desc": "Taunt: enemies attack this guardian first, takes 70% less damage",
+            "desc": "Taunt: enemies attack this hero first, takes 70% less damage",
             "tag": "TNT"
           },
           "atk": 38,
@@ -882,7 +882,7 @@
         {
           "ability": {
             "color": "#FF69D2",
-            "desc": "Taunt: enemies attack this guardian first, takes 70% less damage",
+            "desc": "Taunt: enemies attack this hero first, takes 70% less damage",
             "tag": "TNT"
           },
           "atk": 49,
@@ -909,7 +909,7 @@
           "copies": 1,
           "hp": 500,
           "key": "base",
-          "title": "Moon Guardian"
+          "title": "Moon Hero"
         },
         {
           "ability": {
@@ -949,7 +949,7 @@
         }
       ],
       "id": "moon",
-      "name": "Moon Guardian",
+      "name": "Moon Hero",
       "rarity": "Rare",
       "role": "Tank",
       "skill": {

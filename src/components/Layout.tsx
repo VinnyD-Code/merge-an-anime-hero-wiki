@@ -14,7 +14,7 @@ export function Layout() {
           <Link to="/" className="brand">
             <span className="icon" style={{ backgroundImage: `url(${asset("crab-king.png")})` }} />
             <span>
-              <strong>Merge an Anime Guardian</strong>
+              <strong>Merge an Anime Hero</strong>
               <small>Wiki</small>
             </span>
           </Link>
@@ -39,7 +39,7 @@ export function Layout() {
       <footer className="footer">
         <div className="shell">
           <div>
-            <strong>Merge an Anime Guardian Wiki</strong>
+            <strong>Merge an Anime Hero Wiki</strong>
             <p>A guide to the Roblox game. Numbers can change with game updates.</p>
             <p>Last updated {UPDATED}</p>
             {PLAY_URL && (

@@ -68,7 +68,7 @@ a.card:hover { border-color: var(--line-strong); text-decoration: none; }
 
 .home-hero { margin-top: 12px; border-radius: 16px; overflow: hidden; background-size: cover; background-position: center 35%; image-rendering: pixelated; padding: 28px 16px 16px; position: relative; isolation: isolate; }
 .home-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(11 18 32 / 0.12) 0%, rgb(11 18 32 / 0.72) 42%, rgb(11 18 32 / 0.97) 100%); }
-.home-hero h1 { margin: 0; font-size: 28px; text-shadow: 0 2px 12px rgb(11 18 32 / 0.9); }
+.home-hero h1 { margin: 0; text-wrap: balance; font-size: 28px; text-shadow: 0 2px 12px rgb(11 18 32 / 0.9); }
 .home-hero p { margin: 6px 0 14px; color: var(--ink); }
 .ctas { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 420px; }
 .ctas .btn { padding: 8px 10px; white-space: nowrap; }
