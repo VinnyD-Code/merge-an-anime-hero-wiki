@@ -12,7 +12,7 @@ export function Layout() {
       <header className="topbar">
         <div className="shell">
           <Link to="/" className="brand">
-            <span className="icon" style={{ backgroundImage: `url(${asset("crab-king.png")})` }} />
+            <span className="icon" style={{ backgroundImage: `url(${asset("star.png")})` }} />
             <span>
               <strong>Merge an Anime Hero</strong>
               <small>Wiki</small>

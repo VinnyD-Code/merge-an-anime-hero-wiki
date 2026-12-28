@@ -10,14 +10,14 @@ export function Resources() {
   return (
     <div className="res-grid">
       <article className="card res">
-        <span className="res-mark star" aria-hidden="true">★</span>
+        <img className="res-art" src={asset("star.png")} alt="" />
         <h3>Summon Stars</h3>
         <p>
-          Pay for summons. Earn {wiki.rewards.starsPerWave} for each wave and {wiki.rewards.starsPerBoss} for each gate or boss you beat.
+          Pay for summons. Earn {wiki.rewards.starsPerWave} for each wave and {wiki.rewards.starsPerBoss} for the big enemy or boss at the end of a stage.
         </p>
       </article>
       <article className="card res">
-        <span className="res-mark coin" aria-hidden="true">C</span>
+        <img className="res-art" src={asset("coin.png")} alt="" />
         <h3>Coins</h3>
         <p>Dropped by enemies. They unlock higher levels of the Summon Altar.</p>
       </article>
@@ -31,7 +31,7 @@ export function Resources() {
             </li>
           ))}
         </ul>
-        <p>XP food drops from enemies. Use it on a hero with LEVEL UP.</p>
+        <p>Hero Lunch is the XP food. It drops from enemies. Use it on a hero with LEVEL UP.</p>
       </article>
     </div>
   );

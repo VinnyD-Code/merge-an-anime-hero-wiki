@@ -12,8 +12,8 @@ const entries = [
   ...wiki.stages.map((s) => ({
     to: `/stages#stage-${s.id}`,
     title: `Stage 1-${s.id}`,
-    detail: s.boss ? "Boss stage" : s.elite ? "Elite stage" : "World 1",
-    words: `stage 1-${s.id} ${s.boss ? "boss crab king" : ""} ${s.elite ? "elite" : ""} ${s.variety?.tag ?? ""}`,
+    detail: s.boss ? `Boss: ${s.holderName.toLowerCase()}` : s.elite ? "Elite stage" : "World 1",
+    words: `stage 1-${s.id} ${s.boss ? "boss" : ""} ${s.holderName} ${s.elite ? "elite" : ""} ${s.variety?.tag ?? ""}`,
   })),
   ...pages.map((p) => ({ to: p.to, title: p.title, detail: "Page", words: `${p.title} ${p.text} altar odds pity awakened redeem` })),
 ];

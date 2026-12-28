@@ -15,16 +15,19 @@ export const heroesByRarity = raritiesTopDown.flatMap((r) => data.heroes.filter(
 export const pages = [
   { to: "/heroes", title: "Heroes", icon: "straw-final.png", sprite: true, text: `All ${data.heroes.length} heroes: forms, HP, ATK and skills.` },
   { to: "/summon", title: "Summon", icon: "altar5.png", sprite: false, text: "Altar odds for LV1 to LV5 and the guarantees." },
-  { to: "/stages", title: "Stages", icon: "crab-king.png", sprite: false, text: `World 1: ${data.stages.length} stages, bosses and recommended power.` },
+  { to: "/stages", title: "Stages", icon: "mob-viper_sage.png", sprite: true, text: `World 1: ${data.stages.length} stages, ninja enemies and bosses.` },
   { to: "/guide", title: "Guide", icon: "telepath-final.png", sprite: true, text: "Merging, upgrades, Awakened and copies needed." },
   { to: "/codes", title: "Codes", icon: "notebook-final.png", sprite: true, text: "How to redeem, and every announced code." },
 ];
 
-/** What a hero's final form does for the team, if it is a support. */
-export function supportOf(h: Hero): "Healer" | "Shield" | null {
-  const tag = h.forms[2].ability?.tag;
-  return tag === "HEL" ? "Healer" : tag === "SHD" ? "Shield" : null;
+/** How a support helps the team; null for everyone else. */
+export function supportOf(h: Hero): "Heals" | "Shields" | null {
+  const kind = "support" in h ? h.support : null;
+  return kind === "heal" ? "Heals" : kind === "shield" ? "Shields" : null;
 }
+
+/** Regular enemies have no names on screen in game; these describe their art. */
+export const ENEMY: Record<string, string> = { rogue: "Rogue ninja", serpent: "Serpent", cloud: "Cloud rogue" };
 
 export function rarityStyle(name: string): CSSProperties {
   const color = data.rarities.find((r) => r.name === name)?.color;

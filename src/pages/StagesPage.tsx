@@ -1,33 +1,34 @@
 import { useEffect, type CSSProperties } from "react";
 import { useLocation } from "react-router-dom";
+import { EnemyArt } from "../components/Enemy";
+import { Icon } from "../components/Icon";
 import { Page } from "../components/Page";
-import { asset, formatNum, wiki } from "../lib/wiki";
+import { asset, ENEMY, formatNum, wiki } from "../lib/wiki";
 
 type Stage = (typeof wiki.stages)[number];
 const R = wiki.rewards;
-const chapters = [...new Set(wiki.stages.map((s) => s.chapter))];
-const toc = chapters.map((c) => ({ id: `chapter-${c}`, label: `Chapter ${c} (1-${c * 5 - 4} to 1-${c * 5})` }));
+// The places are named after their art; the game shows the picture, not a name.
+const PLACES = ["Training Ground", "Dark Forest", "Rooftops", "Waterfall Valley"];
+const areas = PLACES.map((name, i) => ({ n: i + 1, name, list: wiki.stages.filter((s) => s.area === i + 1) }));
+const range = (list: Stage[]) => `1-${list[0].id} to 1-${list[list.length - 1].id}`;
+const toc = areas.map((a) => ({ id: `area-${a.n}`, label: `${a.name} (${range(a.list)})` }));
 
 const SKY: Record<string, string> = {
-  morning: "Morning",
-  noon: "Noon",
-  sunset: "Sunset",
+  day: "Day",
+  evening: "Evening",
   dusk: "Dusk",
+  gloom: "Gloom",
   night: "Night",
   bloodmoon: "Blood moon",
 };
-// Names for the colour each chapter washes its enemies in.
-const TINT: Record<number, string> = { 3: "Coral", 4: "Ice blue", 5: "Gold", 6: "Violet", 7: "Ember", 8: "Storm" };
+const chapterBosses = wiki.stages.filter((s) => s.id % 10 === 0);
+const captain = wiki.stages.find((s) => s.holder === "cloud")!;
 
 // Coins and XP from beating every wave once; boss helpers are extra.
 const coins = (s: Stage) => s.coinPerKill * s.waves.reduce((a, b) => a + b, 0);
 const xp = (s: Stage) => Math.round(coins(s) * R.xpPerCoin);
 const firstStars = (s: Stage) => s.waves.length * R.starsPerWave + R.starsPerBoss + s.bonusStars;
-
-function theme(list: Stage[]) {
-  const skies = [...new Set(list.map((s) => SKY[s.sky]))];
-  return skies.length > 1 ? `${skies[0]} to ${skies[skies.length - 1].toLowerCase()}` : skies[0];
-}
+const title = (name: string) => name.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
 
 function Rewards({ s }: { s: Stage }) {
   return (
@@ -38,7 +39,9 @@ function Rewards({ s }: { s: Stage }) {
       </div>
       <div>
         <dt>Coins</dt>
-        <dd>{formatNum(coins(s))}</dd>
+        <dd>
+          <Icon name="coin" size={16} /> {formatNum(coins(s))}
+        </dd>
       </div>
       <div>
         <dt>XP</dt>
@@ -46,7 +49,9 @@ function Rewards({ s }: { s: Stage }) {
       </div>
       <div>
         <dt>First clear</dt>
-        <dd>{firstStars(s)} ★</dd>
+        <dd>
+          <Icon name="star" size={16} /> {firstStars(s)}
+        </dd>
       </div>
     </dl>
   );
@@ -60,16 +65,20 @@ function BossCard({ s }: { s: Stage }) {
   return (
     <article className="card boss-stage" id={`stage-${s.id}`}>
       <header>
-        <img src={asset("crab-king.png")} alt="" />
+        <EnemyArt id={s.holder} size={96} />
         <div>
-          <span className="chip boss-chip">BOSS</span>
-          <h3>1-{s.id} Crab King</h3>
+          <span className="chip boss-chip">{s.id % 10 === 0 ? "CHAPTER BOSS" : "BOSS"}</span>
+          <h3>
+            1-{s.id} {title(s.holderName)}
+          </h3>
           <p>
-            Boss HP <strong>{formatNum(s.bossHp!)}</strong> · PWR <strong className="pwr">{formatNum(s.power)}</strong>
+            HP <strong>{formatNum(s.hp)}</strong> · PWR <strong className="pwr">{formatNum(s.power)}</strong>
           </p>
         </div>
       </header>
-      {s.helpers && <p>Calls {s.helpers} helpers partway through the fight.</p>}
+      <p>
+        Waves: {s.enemies.map((e) => ENEMY[e].toLowerCase()).join(", ")}.{s.helpers ? ` Calls ${s.helpers} helpers partway through the fight.` : ""}
+      </p>
       <Rewards s={s} />
       {extra.map((line) => (
         <p key={String(line)} className="note">{line}</p>
@@ -84,36 +93,54 @@ export function StagesPage() {
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
   }, [hash]);
   return (
-    <Page title="World 1 Stages" toc={toc} intro={`${wiki.stages.length} stages in ${chapters.length} chapters. Each chapter ends with a Crab King boss. PWR is the recommended team power.`}>
+    <Page title="World 1 Stages" toc={toc} intro={`${wiki.stages.length} stages in ${areas.length} places. Every 5th stage is a boss, and every 10th is a chapter boss. PWR is the recommended team power.`}>
       <p className="note">
-        Coins and XP are what a stage's waves drop; XP arrives as XP items. First clear counts every Star the first win pays:{" "}
-        {R.starsPerWave} per wave, {R.starsPerBoss} for the gate or boss, plus any bonus. Replays pay {R.starsPerWave} Star per{" "}
-        {R.replayWavesPerStar} waves and {R.starsPerBoss} for the gate.
+        Coins and XP are what a stage's waves drop; XP arrives as Hero Lunch. First clear counts every Star the first win pays:{" "}
+        {R.starsPerWave} per wave, {R.starsPerBoss} for the big enemy at the end, plus any bonus. Replays pay {R.starsPerWave} Star per{" "}
+        {R.replayWavesPerStar} waves and {R.starsPerBoss} for the big enemy.
       </p>
-      <nav className="chapter-nav" aria-label="Jump to chapter">
-        {chapters.map((c) => (
-          <a key={c} href={`#chapter-${c}`}>Ch {c}</a>
+      <h2 id="enemies">Enemies and bosses</h2>
+      <ul className="roster">
+        {Object.entries(ENEMY).map(([id, name]) => (
+          <li key={id} className="card">
+            <EnemyArt id={id} />
+            <strong>{name}</strong>
+            <small>{id === "serpent" ? "Giant Serpent at the end of most stages" : id === "cloud" ? `Storm Captain on 1-${captain.id}, 1-15, 1-25, 1-35` : "In the waves"}</small>
+          </li>
+        ))}
+        {chapterBosses.map((s) => (
+          <li key={s.holder} className="card">
+            <EnemyArt id={s.holder} />
+            <strong>{title(s.holderName)}</strong>
+            <small>Chapter boss on 1-{s.id}</small>
+          </li>
+        ))}
+      </ul>
+      <nav className="chapter-nav" aria-label="Jump to stages">
+        {areas.map((a) => (
+          <a key={a.n} href={`#area-${a.n}`}>
+            {a.list[0].id} to {a.list[a.list.length - 1].id}
+          </a>
         ))}
       </nav>
-      {chapters.map((c) => {
-        const list = wiki.stages.filter((s) => s.chapter === c);
-        const tint = list[0].tint;
+      {areas.map((a) => {
+        const skies = [...new Set(a.list.map((s) => SKY[s.sky]))];
         return (
-          <section key={c} id={`chapter-${c}`} className="chapter">
-            <h2>Chapter {c}</h2>
-            <p className="theme">
-              <span>{theme(list)} sky</span>
-              {tint && (
-                <span>
-                  <i style={{ background: tint }} />
-                  {TINT[c]} enemies
-                </span>
-              )}
-            </p>
+          <section key={a.n} id={`area-${a.n}`} className="chapter">
+            <h2>{a.name}</h2>
+            <figure className="area">
+              <img src={asset(`area-${a.n}.png`)} alt={`${a.name} backdrop`} />
+              <figcaption>
+                Stages {range(a.list)} · {skies[0]} to {skies[skies.length - 1].toLowerCase()} sky
+              </figcaption>
+            </figure>
             <ul className="stage-list">
-              {list
-                .filter((s) => !s.boss)
-                .map((s) => (
+              {a.list.map((s) =>
+                s.boss ? (
+                  <li key={s.id}>
+                    <BossCard s={s} />
+                  </li>
+                ) : (
                   <li key={s.id} id={`stage-${s.id}`} className="card">
                     <p>
                       <strong>1-{s.id}</strong>
@@ -121,16 +148,21 @@ export function StagesPage() {
                       {s.variety && (
                         <span className="chip" style={{ "--rc": s.variety.color } as CSSProperties}>{s.variety.tag}</span>
                       )}
-                      <span className="desc">{s.variety?.desc ?? (s.elite ? "Tougher enemies" : "Regular enemies")}</span>
+                      <span className="desc">
+                        {s.variety ? `${s.variety.desc}: ` : ""}
+                        {s.enemies.map((e) => ENEMY[e]).join(", ")}
+                      </span>
                       <span className="pwr">PWR {formatNum(s.power)}</span>
+                    </p>
+                    <p className="holder">
+                      <EnemyArt id={s.holder} size={40} />
+                      {title(s.holderName)} HP <strong>{formatNum(s.hp)}</strong>
                     </p>
                     <Rewards s={s} />
                   </li>
-                ))}
+                ),
+              )}
             </ul>
-            {list.filter((s) => s.boss).map((s) => (
-              <BossCard key={s.id} s={s} />
-            ))}
           </section>
         );
       })}

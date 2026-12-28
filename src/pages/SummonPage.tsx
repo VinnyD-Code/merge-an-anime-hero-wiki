@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Icon } from "../components/Icon";
 import { OddsMix } from "../components/OddsMix";
 import { Page } from "../components/Page";
 import { asset, formatNum, raritiesTopDown, rarityStyle, wiki } from "../lib/wiki";
@@ -46,13 +47,23 @@ export function SummonPage() {
             <tr>
               <th>Stars per summon</th>
               {wiki.altar.map((a) => (
-                <td key={a.level} className="num">★ {a.stars}</td>
+                <td key={a.level} className="num">
+                  <Icon name="star" size={14} /> {a.stars}
+                </td>
               ))}
             </tr>
             <tr>
               <th>Coins to unlock</th>
               {wiki.altar.map((a) => (
-                <td key={a.level} className="num">{a.coins ? formatNum(a.coins) : "Free"}</td>
+                <td key={a.level} className="num">
+                  {a.coins ? (
+                    <>
+                      <Icon name="coin" size={14} /> {formatNum(a.coins)}
+                    </>
+                  ) : (
+                    "Free"
+                  )}
+                </td>
               ))}
             </tr>
           </tbody>

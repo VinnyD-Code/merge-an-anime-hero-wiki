@@ -149,14 +149,12 @@ th.num button { width: 100%; text-align: right; }
 
 .altar-card { display: grid; gap: 14px; align-items: center; padding: 14px; }
 .altar-card > img { width: 256px; margin: 0 auto; }
-.chapter-nav { position: sticky; top: var(--head); z-index: 10; display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; padding: 8px 0; background: var(--bg); }
+.chapter-nav { position: sticky; top: var(--head); z-index: 10; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 8px 0; background: var(--bg); }
 .chapter-nav a { display: flex; align-items: center; justify-content: center; min-height: 40px; border: 2px solid var(--line-strong); border-radius: 6px; background: var(--panel); font-size: 13px; font-weight: 700; white-space: nowrap; }
 .chapter { scroll-margin-top: calc(var(--head) + 56px); }
 .chapter h2 { margin-bottom: 4px; }
-.theme { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 10px; color: var(--muted); font-size: 14px; }
-.theme i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 50%; }
 .stage-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.stage-list li, .boss-stage { padding: 10px 12px; scroll-margin-top: calc(var(--head) + 64px); }
+.stage-list li.card, .boss-stage { padding: 10px 12px; scroll-margin-top: calc(var(--head) + 64px); }
 .stage-list p { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 8px; }
 .stage-list .pwr { margin-left: auto; font-weight: 700; }
 .pwr { color: var(--primary); }
@@ -164,9 +162,8 @@ th.num button { width: 100%; text-align: right; }
 .rewards { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 6px; margin: 0; }
 .rewards dt { color: var(--muted); font-size: 11px; }
 .rewards dd { margin: 0; font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.boss-stage { margin-top: 8px; border-color: rgb(255 122 89 / 0.7); background: linear-gradient(160deg, #2c1a22, var(--panel) 70%); }
+.boss-stage { border-color: rgb(255 122 89 / 0.7); background: linear-gradient(160deg, #2c1a22, var(--panel) 70%); }
 .boss-stage header { display: flex; align-items: center; gap: 12px; }
-.boss-stage img { width: 84px; flex: none; }
 .boss-stage h3 { margin: 4px 0 0; }
 .boss-stage header p { margin: 2px 0 0; font-size: 14px; }
 .boss-stage > p { margin: 8px 0; font-size: 14px; }
@@ -197,9 +194,6 @@ kbd { padding: 1px 8px; border: 2px solid var(--line); border-radius: 4px; backg
 .res-grid { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .res { padding: 14px; }
 .res p { margin: 6px 0 0; font-size: 14px; color: var(--muted); line-height: 1.45; }
-.res-mark { display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 8px; border-radius: 50%; font: 800 20px "Inter", system-ui, sans-serif; color: var(--on-fill); }
-.res-mark.star { background: radial-gradient(circle at 35% 30%, #c9efff, var(--accent)); }
-.res-mark.coin { background: radial-gradient(circle at 35% 30%, #ffe3a3, var(--primary)); }
 .food { grid-column: 1 / -1; }
 .food ul { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; padding: 0; list-style: none; text-align: center; }
 .food li { display: flex; flex-direction: column; align-items: center; }
@@ -261,3 +255,14 @@ kbd { padding: 1px 8px; border: 2px solid var(--line); border-radius: 4px; backg
   .home-hero h1 { font-size: 40px; }
   .showcase { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
 }
+
+.ico { display: inline-block; vertical-align: -3px; }
+.roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.roster li { display: flex; flex-direction: column; align-items: center; padding: 8px; text-align: center; line-height: 1.3; }
+.roster small { color: var(--muted); }
+.area { margin: 0 0 10px; }
+.area img { display: block; width: 100%; border-radius: 14px; border: 1px solid var(--line); }
+.area figcaption { margin-top: 4px; color: var(--muted); font-size: 14px; }
+.stage-list .holder { margin: -4px 0 6px; font-size: 14px; gap: 4px 6px; }
+.res > .res-art { width: 48px; height: 48px; margin-bottom: 8px; }
+.role-line { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }

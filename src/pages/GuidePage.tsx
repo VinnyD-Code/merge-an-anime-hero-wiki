@@ -12,13 +12,13 @@ const toc = [
   { id: "collect", label: "What you collect" },
   { id: "path", label: "How a hero grows" },
   { id: "copies", label: "Copies you need" },
-  { id: "roles", label: "Tanks and fighters" },
-  { id: "support", label: "Healers and shields" },
+  { id: "roles", label: "Hero roles" },
+  { id: "support", label: "The supports" },
 ];
 
 export function GuidePage() {
   return (
-    <Page title="How to play" toc={toc} intro="Summon heroes, merge copies and build a team that can break the gate.">
+    <Page title="How to play" toc={toc} intro="Summon heroes, merge copies and build a team that can beat the bosses.">
       <h2 id="basics">The basics</h2>
       <ol>
         <li>Summon heroes at the <Link to="/summon">Altar</Link> with Summon Stars.</li>
@@ -65,13 +65,20 @@ export function GuidePage() {
           ))}
         </tbody>
       </table>
-      <h2 id="roles">Tanks and fighters</h2>
-      <p>Tanks soak up hits. Fighters hit hard but have less health. A team wants both.</p>
-      <p>
-        <Link to="/heroes?role=Tank">See the tanks</Link> · <Link to="/heroes?role=Fighter">See the fighters</Link>
-      </p>
-      <h2 id="support">Healers and shields</h2>
-      <p>Healers give health back. Shields block hits for the whole team. Both start at the first upgrade.</p>
+      <h2 id="roles">Attackers, defenders and supports</h2>
+      <p>Every hero has one of three roles. A team wants a mix.</p>
+      <ul>
+        <li>
+          <strong>Attacker</strong>: hits hard. <Link to="/heroes?role=Attacker">See the attackers</Link>
+        </li>
+        <li>
+          <strong>Defender</strong> (tank): soaks up hits. <Link to="/heroes?role=Defender">See the defenders</Link>
+        </li>
+        <li>
+          <strong>Support</strong>: heals or shields the team, from the first upgrade. <Link to="/heroes?role=Support">See the supports</Link>
+        </li>
+      </ul>
+      <h2 id="support">The supports</h2>
       <ul className="support-list">
         {supports.map((h) => (
           <li key={h.id}>
@@ -79,7 +86,7 @@ export function GuidePage() {
               <Sprite id={h.id} form="final" size={64} />
               <span>
                 <strong>{h.name}</strong>
-                <small>{supportOf(h)}</small>
+                <small>{supportOf(h)} the team</small>
               </span>
             </Link>
           </li>

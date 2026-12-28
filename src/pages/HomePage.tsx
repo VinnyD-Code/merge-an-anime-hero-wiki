@@ -9,7 +9,7 @@ import { asset, pages, rarityStyle, wiki } from "../lib/wiki";
 export function HomePage() {
   return (
     <>
-      <section className="home-hero" style={{ backgroundImage: `url(${asset("pier.png")})` }}>
+      <section className="home-hero" style={{ backgroundImage: `url(${asset("area-1.png")})` }}>
         <h1>Merge an Anime Hero Wiki</h1>
         <p>Heroes, summon odds, stages and codes.</p>
         <div className="ctas">

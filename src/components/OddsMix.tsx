@@ -1,3 +1,4 @@
+import { Icon } from "./Icon";
 import { raritiesTopDown, rarityStyle, wiki } from "../lib/wiki";
 
 /** One stacked bar per altar level, rarest on the left. */
@@ -14,7 +15,9 @@ export function OddsMix() {
                 <i key={r.name} style={{ ...rarityStyle(r.name), flexGrow: odds[r.name] }} />
               ))}
             </span>
-            <small>★ {a.stars}</small>
+            <small>
+              <Icon name="star" size={14} /> {a.stars}
+            </small>
           </div>
         );
       })}

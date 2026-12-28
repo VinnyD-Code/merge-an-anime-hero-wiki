@@ -40,11 +40,18 @@ export function HeroDetailPage() {
               <dt>Rarity</dt>
               <dd className="rarity">{hero.rarity}</dd>
               <dt>Role</dt>
-              <dd>{hero.role}</dd>
-              <dt>How to get</dt>
               <dd>
-                <Link to="/summon">Summon Altar</Link>
+                {hero.role}
+                <small className="role-line">{hero.roleLine}</small>
               </dd>
+              {hero.altar && (
+                <>
+                  <dt>How to get</dt>
+                  <dd>
+                    <Link to="/summon">Summon Altar</Link>
+                  </dd>
+                </>
+              )}
               <dt>Copies to Awaken</dt>
               <dd>{top.copies}</dd>
               <dt>Awakened HP</dt>
@@ -82,26 +89,30 @@ export function HeroDetailPage() {
             </div>
             <p className="note">HP and ATK are each form's starting values; in-game boosts add to them. Bars compare with the highest of any hero.</p>
 
-            <h2>Chance to summon a {hero.rarity} hero</h2>
-            <div className="scroll">
-              <table>
-                <thead>
-                  <tr>
-                    {wiki.altar.map((a) => (
-                      <th key={a.level} className="num">Altar LV{a.level}</th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    {wiki.altar.map((a) => (
-                      <td key={a.level} className="num">{(a.odds as Record<string, number>)[rarityOf(hero.rarity).name]}%</td>
-                    ))}
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="note">This is the chance of any {hero.rarity} hero. The ODDS button in game shows each hero's own chance.</p>
+            {hero.altar && (
+              <>
+                <h2>Chance to summon a {hero.rarity} hero</h2>
+                <div className="scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        {wiki.altar.map((a) => (
+                          <th key={a.level} className="num">Altar LV{a.level}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        {wiki.altar.map((a) => (
+                          <td key={a.level} className="num">{(a.odds as Record<string, number>)[rarityOf(hero.rarity).name]}%</td>
+                        ))}
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="note">This is the chance of any {hero.rarity} hero. The ODDS button in game shows each hero's own chance.</p>
+              </>
+            )}
           </div>
         </div>
         <nav className="pager">
