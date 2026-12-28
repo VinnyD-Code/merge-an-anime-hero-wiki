@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { OddsMix } from "../components/OddsMix";
 import { Page } from "../components/Page";
 import { asset, formatNum, raritiesTopDown, rarityStyle, wiki } from "../lib/wiki";
 
@@ -19,6 +20,7 @@ export function SummonPage() {
       intro="Spend Summon Stars to summon heroes. Coins unlock higher altar levels, which have better odds and cost more Stars per summon."
     >
       <h2 id="compare">All altar levels</h2>
+      <OddsMix />
       <div className="scroll">
         <table className="odds-table">
           <thead>
@@ -84,6 +86,7 @@ export function SummonPage() {
       <ul>
         <li>An Epic or better within <strong>{wiki.pity.epic} Stars</strong> spent.</li>
         <li>A Legendary within <strong>{wiki.pity.legendary} Stars</strong> spent.</li>
+        <li>The count is shared by every altar level and starts again after a hit.</li>
       </ul>
       <p className="note">The ODDS button in game shows each hero's exact chance.</p>
     </Page>

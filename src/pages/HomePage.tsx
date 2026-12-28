@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
 import { CodesBox } from "../components/CodesBox";
+import { OddsMix } from "../components/OddsMix";
 import { PageIcon } from "../components/PageIcon";
+import { Resources } from "../components/Resources";
 import { Sprite } from "../components/Sprite";
-import { asset, pages, rarityStyle, raritiesTopDown, wiki } from "../lib/wiki";
+import { asset, pages, rarityStyle, wiki } from "../lib/wiki";
 
-const chapters = new Set(wiki.stages.map((s) => s.chapter)).size;
 export function HomePage() {
   return (
     <>
@@ -37,7 +38,7 @@ export function HomePage() {
         <Link to="/heroes">See all {wiki.heroes.length} heroes →</Link>
       </p>
 
-      <h2>Guides</h2>
+      <h2>Explore</h2>
       <div className="guide-grid">
         {pages.map((p) => (
           <Link key={p.to} to={p.to} className="card guide-card">
@@ -50,31 +51,13 @@ export function HomePage() {
         ))}
       </div>
 
-      <h2>At a glance</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Rarity</th>
-            <th className="num">Heroes</th>
-            <th className="num">LV1 odds</th>
-            <th className="num">LV5 odds</th>
-          </tr>
-        </thead>
-        <tbody>
-          {raritiesTopDown.map((r) => (
-            <tr key={r.name} style={rarityStyle(r.name)}>
-              <th>
-                <Link className="rarity" to={`/heroes?rarity=${r.name}`}>{r.name}</Link>
-              </th>
-              <td className="num">{wiki.heroes.filter((h) => h.rarity === r.name).length}</td>
-              <td className="num">{(wiki.altar[0].odds as Record<string, number>)[r.name]}%</td>
-              <td className="num">{(wiki.altar[4].odds as Record<string, number>)[r.name]}%</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      <p className="note">
-        World 1 has {chapters} chapters. An Epic or better is guaranteed within {wiki.pity.epic} Stars.
+      <h2>What you collect</h2>
+      <Resources />
+
+      <h2>Summon odds by altar level</h2>
+      <OddsMix />
+      <p>
+        <Link to="/summon">Full odds and guarantees →</Link>
       </p>
     </>
   );

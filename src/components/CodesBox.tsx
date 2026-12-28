@@ -31,10 +31,10 @@ export function CodesBox() {
         <b>How to redeem</b>
       <ol className="redeem">
         <li>
-          In the game, tap <kbd>MORE</kbd>
+          In the game, tap <kbd>REWARDS</kbd>
         </li>
         <li>
-          Open <kbd>CODES</kbd>
+          Open the <kbd>CODES</kbd> tab
         </li>
         <li>Type the code</li>
         <li>

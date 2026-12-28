@@ -51,6 +51,11 @@ export function HeroesPage() {
     set("sort", id);
   };
   const head = { sort, reverse, onSort };
+  // Cards are grouped under rarity headings while they are in rarity order.
+  const groups: { name: string | null; list: Hero[] }[] =
+    sort === "rarity"
+      ? [...new Set(shown.map((h) => h.rarity))].map((name) => ({ name, list: shown.filter((h) => h.rarity === name) }))
+      : [{ name: null, list: shown }];
 
   return (
     <Page title="Heroes" intro={`All ${wiki.heroes.length} heroes. HP and ATK shown here are the Awakened form's.`}>
@@ -97,11 +102,20 @@ export function HeroesPage() {
       </div>
 
       {view === "cards" ? (
-        <div className="hero-grid">
-          {shown.map((h) => (
-            <HeroCard key={h.id} hero={h} />
-          ))}
-        </div>
+        groups.map((g) => (
+          <section key={g.name ?? "all"}>
+            {g.name && (
+              <h2 className="rarity-head" style={rarityStyle(g.name)}>
+                {g.name} <span>{g.list.length}</span>
+              </h2>
+            )}
+            <div className="hero-grid">
+              {g.list.map((h) => (
+                <HeroCard key={h.id} hero={h} />
+              ))}
+            </div>
+          </section>
+        ))
       ) : (
         <div className="scroll">
           <table className="hero-table">

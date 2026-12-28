@@ -5,7 +5,7 @@ export const wiki = data;
 export type Hero = (typeof data.heroes)[number];
 export type FormKey = "base" | "first" | "final" | "awakened";
 
-export const UPDATED = "Dec 25, 2026";
+export const UPDATED = "Dec 27, 2026";
 /** The game's Roblox page. The "Play on Roblox" links stay hidden while this is empty. */
 export const PLAY_URL: string = "";
 export const raritiesTopDown = [...data.rarities].reverse();
@@ -19,6 +19,12 @@ export const pages = [
   { to: "/guide", title: "Guide", icon: "telepath-final.png", sprite: true, text: "Merging, upgrades, Awakened and copies needed." },
   { to: "/codes", title: "Codes", icon: "notebook-final.png", sprite: true, text: "How to redeem, and every announced code." },
 ];
+
+/** What a hero's final form does for the team, if it is a support. */
+export function supportOf(h: Hero): "Healer" | "Shield" | null {
+  const tag = h.forms[2].ability?.tag;
+  return tag === "HEL" ? "Healer" : tag === "SHD" ? "Shield" : null;
+}
 
 export function rarityStyle(name: string): CSSProperties {
   const color = data.rarities.find((r) => r.name === name)?.color;
